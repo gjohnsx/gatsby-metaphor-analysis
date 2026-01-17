@@ -1,0 +1,230 @@
+# The Great Gatsby — Metaphor Inventory
+
+Edition: Project Gutenberg (line numbers approximate within `great-gatsby.txt`).
+Legend: [Metaphor] implicit comparison; [Extended] sustained metaphor/symbol; [Simile] flagged per request; [Symbol] recurring emblem.
+
+## Chapter I
+- **Hard rock or wet marsh** [Metaphor]
+  - Quote: "Conduct may be founded on the hard rock or the wet marshes" (Ch. I, early ~l.88)
+  - Literal meaning: Nick likens moral foundations to firm rock or unstable marsh.
+  - Figurative meaning: People build their ethics on solidity or weakness; sets moral frame.
+  - Thematic connection: morality vs. carelessness; class solidity.
+- **Gatsby as seismograph** [Metaphor]
+  - Quote: "heightened sensitivity ... as if he were related to one of those intricate machines that register earthquakes ten thousand miles away" (Ch. I, early ~l.98)
+  - Literal meaning: Gatsby compared to a precise instrument sensing distant tremors.
+  - Figurative meaning: His acute responsiveness to possibility and desire.
+  - Thematic connection: American Dream’s attunement to opportunity; illusion vs. reality.
+- **Foul dust in the wake of dreams** [Extended]
+  - Quote: "what foul dust floated in the wake of his dreams" (Ch. I, early ~l.104)
+  - Literal meaning: Imagines corruption trailing Gatsby’s aspirations like debris behind a boat.
+  - Figurative meaning: Pursuit of dreams leaves moral pollution and casualties.
+  - Thematic connection: Cost of the dream; moral decay.
+- **Warm centre / ragged edge** [Metaphor]
+  - Quote: "the warm centre of the world... the Middle West now seemed like the ragged edge of the universe" (Ch. I, early ~l.124)
+  - Literal meaning: Midwest likened first to a cozy centre, then to a fraying edge.
+  - Figurative meaning: Nick’s shifting sense of belonging; loss of moral centre when he goes East.
+  - Thematic connection: East/West divide; displacement; American Dream’s pull.
+- **Books like new money** [Simile]
+  - Quote: "they stood on my shelf in red and gold like new money from the mint" (Ch. I, mid ~l.160)
+  - Literal meaning: Financial books compared to freshly minted coins.
+  - Figurative meaning: Education and self-improvement framed as wealth; commodification of knowledge.
+  - Thematic connection: Wealth/class performance; aspiration.
+- **Twin Eggs as a barnyard** [Extended/Symbol]
+  - Quote: "a pair of enormous eggs... the great wet barnyard of Long Island Sound" (Ch. I, mid ~l.174-177)
+  - Literal meaning: Landmasses likened to eggs and the Sound to a barnyard.
+  - Figurative meaning: East/West Egg’s identical shells but different contents; fragility and artificial breeding of class distinctions.
+  - Thematic connection: Wealth/class; illusion vs. reality.
+- **Green light across the bay** [Symbol/Extended]
+  - Quote: "a single green light, minute and far away..." (Ch. I, end ~l.770)
+  - Literal meaning: Gatsby reaches toward the light at Daisy’s dock.
+  - Figurative meaning: Distant, receding dream of Daisy and the American Dream itself.
+  - Thematic connection: American Dream; time; longing; illusion vs. reality.
+
+## Chapter II
+- **Valley of ashes farm** [Extended]
+  - Quote: "a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens" (Ch. II, open ~l.781)
+  - Literal meaning: Industrial wasteland imagined as a farm of ashes.
+  - Figurative meaning: Moral/spiritual desolation produced by wealth; fertility reversed into decay.
+  - Thematic connection: Moral decay; class inequality; cost of the dream.
+- **Ash-grey men already crumbling** [Extended]
+  - Quote: "ash-grey men, who move dimly and already crumbling through the powdery air" (Ch. II, open ~l.783)
+  - Literal meaning: Laborers described as ash figures disintegrating.
+  - Figurative meaning: Working class dehumanized by industrial waste; lives eroding.
+  - Thematic connection: Class exploitation; moral decay.
+- **Eyes of Doctor T. J. Eckleburg** [Symbol/Extended]
+  - Quote: "blue and gigantic... brood on over the solemn dumping ground" (Ch. II, open ~l.791-794)
+  - Literal meaning: Fading billboard eyes staring over the ash heap.
+  - Figurative meaning: Surrogate/absent God witnessing corruption; moral surveillance without action.
+  - Thematic connection: Moral judgment; illusion vs. reality; emptiness of modern faith.
+- **Long white cake of apartments** [Metaphor]
+  - Quote: "one slice in a long white cake of apartment-houses" (Ch. II, mid ~l.973)
+  - Literal meaning: Row of flats compared to a layered cake.
+  - Figurative meaning: Artificial sweetness covering duplicity; commodified domesticity.
+  - Thematic connection: Urban superficiality; class performance.
+- **Within and without** [Metaphor]
+  - Quote: "I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life" (Ch. II, late ~l.1238)
+  - Literal meaning: Nick describes himself as both inside and outside the scene.
+  - Figurative meaning: Liminal observer status; attraction and disgust at urban excess.
+  - Thematic connection: Illusion vs. reality; moral ambivalence.
+- **Ashes grow like wheat** [Simile]
+  - Quote: "ashes grow like wheat" (Ch. II, open ~l.781)
+  - Literal meaning: Ash production likened to crop growth.
+  - Figurative meaning: Industrial ruin spreading with natural inevitability.
+  - Thematic connection: Moral decay; inversion of prosperity.
+
+## Chapter III
+- **Guests like moths** [Simile]
+  - Quote: "men and girls came and went like moths among the whisperings and the champagne and the stars" (Ch. III, open ~l.1326)
+  - Literal meaning: Partygoers compared to moths flitting toward light.
+  - Figurative meaning: Fragile, directionless attraction to glamour; self-immolating desire.
+  - Thematic connection: Illusion vs. reality; spectacle of wealth.
+- **Earth lurches from the sun** [Metaphor]
+  - Quote: "The lights grow brighter as the earth lurches away from the sun" (Ch. III, early ~l.1366)
+  - Literal meaning: Party lights intensify as night falls.
+  - Figurative meaning: Moral bearings slip as night’s revelry begins; artificial light replaces natural order.
+  - Thematic connection: Moral drift; modernity’s artificiality.
+- **Sea-change of faces and voices** [Metaphor]
+  - Quote: "glide on through the sea-change of faces and voices and colour under the constantly changing light" (Ch. III, early ~l.1374)
+  - Literal meaning: Party crowd likened to a shifting sea.
+  - Figurative meaning: Social fluidity and instability; loss of individuality.
+  - Thematic connection: Illusion vs. reality; instability of identity.
+- **Yellow cocktail music** [Metaphoric epithet]
+  - Quote: "the orchestra is playing yellow cocktail music" (Ch. III, mid ~l.1470)
+  - Literal meaning: Music given a color/flavor.
+  - Figurative meaning: Synesthetic glamorization of excess; sensory overload as luxury.
+  - Thematic connection: Spectacle of wealth; artificial sensation.
+
+## Chapter IV
+- **World and its mistress twinkling** [Personifying Metaphor]
+  - Quote: "the world and its mistress returned to Gatsby’s house and twinkled hilariously on his lawn" (Ch. IV, open ~l.2056)
+  - Literal meaning: Society imagined as a couple visiting Gatsby’s parties.
+  - Figurative meaning: All of fashionable society frivolously consuming his hospitality without commitment.
+  - Thematic connection: Spectacle of wealth; exploitation; illusion.
+- **Goat-like guests** [Simile]
+  - Quote: guests who "flipped up their noses like goats" (Ch. IV, early ~l.2070s)
+  - Literal meaning: Snobbish gesture compared to goats.
+  - Figurative meaning: Herdlike, pretentious judgment of East Eggers.
+  - Thematic connection: Class snobbery; emptiness of elite manners.
+- **City as first wild promise** [Metaphor]
+  - Quote: "the city seen for the first time, in its first wild promise of all the mystery and the beauty in the world" (Ch. IV, mid ~l.2319)
+  - Literal meaning: Manhattan viewed from Queensboro Bridge as pure promise.
+  - Figurative meaning: Urban space as embodiment of limitless possibility, before corruption intrudes.
+  - Thematic connection: American Dream; illusion vs. reality.
+
+## Chapter V
+- **Defunct clock** [Symbol]
+  - Quote: Gatsby balances "a defunct mantelpiece clock" (Ch. V, early ~l.2969)
+  - Literal meaning: Nonworking clock nearly topples during reunion.
+  - Figurative meaning: Time cannot be reset; Gatsby’s attempt to stop/repair the past is fragile.
+  - Thematic connection: Time; illusion of repeating the past.
+- **Wild tonic voice** [Metaphor]
+  - Quote: "The exhilarating ripple of her voice was a wild tonic in the rain" (Ch. V, mid ~l.2922)
+  - Literal meaning: Daisy’s voice likened to an intoxicant.
+  - Figurative meaning: Her allure intoxicates and revives; emotion as substance.
+  - Thematic connection: Desire; illusion vs. reality; wealth’s seduction.
+- **Green light redefined** [Symbol]
+  - Quote: "Now it was again a green light on a dock. His count of enchanted objects had diminished by one" (Ch. V, late ~l.3215)
+  - Literal meaning: After reunion, the light becomes ordinary.
+  - Figurative meaning: Dream loses mystique once seemingly attained; magic of aspiration fades when reality intrudes.
+  - Thematic connection: American Dream; disillusionment.
+- **Colossal vitality of illusion** [Extended]
+  - Quote: "Daisy tumbled short of his dreams—not through her own fault, but because of the colossal vitality of his illusion" (Ch. V, late ~l.3312)
+  - Literal meaning: Gatsby’s dream personified as something too enormous to match reality.
+  - Figurative meaning: Idealization outgrows the real Daisy; dream supplants person.
+  - Thematic connection: Illusion vs. reality; American Dream’s inflation.
+- **Ghostly heart’s hoard** [Metaphor]
+  - Quote: "No amount of fire or freshness can challenge what a man will store up in his ghostly heart" (Ch. V, late ~l.3316)
+  - Literal meaning: Memory/longing stored like treasure in a spectral heart.
+  - Figurative meaning: Inner fantasies overpower present experience; nostalgia as haunting.
+  - Thematic connection: Time; illusion; desire.
+
+## Chapter VI
+- **Platonic self-creation** [Metaphor]
+  - Quote: "Jay Gatsby of West Egg... sprang from his Platonic conception of himself" (Ch. VI, early ~l.3369)
+  - Literal meaning: Gatsby’s identity born from an ideal Form, not biography.
+  - Figurative meaning: Self-made myth replaces history; pure idealism drives reinvention.
+  - Thematic connection: American Dream; self-invention; illusion.
+- **Son of God of meretricious beauty** [Metaphor]
+  - Quote: "He was a son of God... about His Father’s business, the service of a vast, vulgar, and meretricious beauty" (Ch. VI, early ~l.3370-3373)
+  - Literal meaning: Gatsby likened to a divine agent serving tawdry beauty.
+  - Figurative meaning: Religious zeal redirected toward material spectacle; moral inversion.
+  - Thematic connection: Worship of wealth; moral decay; illusion vs. reality.
+- **Universe of ineffable gaudiness** [Extended]
+  - Quote: "A universe of ineffable gaudiness spun itself out in his brain... the rock of the world was founded securely on a fairy’s wing" (Ch. VI, early ~l.3387-3396)
+  - Literal meaning: Gatsby’s fantasies described as ornate cosmos built on a fairy’s wing.
+  - Figurative meaning: His world-view rests on fragile, fantastical premises.
+  - Thematic connection: Illusion; instability of the dream; self-invention.
+
+## Chapter VII
+- **Silver idols on the couch** [Simile]
+  - Quote: "Daisy and Jordan lay upon an enormous couch, like silver idols" (Ch. VII, early ~l.3967)
+  - Literal meaning: Women compared to silver statues.
+  - Figurative meaning: Wealth turns them into cold, worshipped objects; inert privilege.
+  - Thematic connection: Wealth/class; objectification; moral inertia.
+- **Voice full of money** [Metaphor]
+  - Quote: "Her voice is full of money" (Ch. VII, mid ~l.4181)
+  - Literal meaning: Daisy’s voice equated with currency.
+  - Figurative meaning: Allure derives from wealth; charm jingles like coins.
+  - Thematic connection: Wealth’s seduction; class identity; illusion.
+- **Drive toward death** [Foreshadowing Metaphor]
+  - Quote: "So we drove on toward death through the cooling twilight" (Ch. VII, late ~l.4825)
+  - Literal meaning: Car ride described as heading toward death.
+  - Figurative meaning: Unseen doom of Myrtle’s death and broader tragic trajectory.
+  - Thematic connection: Fate; cost of recklessness; time.
+- **Watching over nothing** [Metaphor]
+  - Quote: Gatsby stands "watching over nothing" (Ch. VII, end ~l.5206)
+  - Literal meaning: He keeps vigil outside Daisy’s house though she has chosen Tom.
+  - Figurative meaning: Guarding an illusion; devotion to emptiness.
+  - Thematic connection: Illusion vs. reality; unrequited desire.
+
+## Chapter VIII
+- **Following of a grail** [Metaphor]
+  - Quote: "he had committed himself to the following of a grail" (Ch. VIII, early ~l.5290)
+  - Literal meaning: Gatsby’s pursuit likened to a holy quest.
+  - Figurative meaning: Daisy becomes sacred object of chivalric devotion; quest doomed by impurity of motives around him.
+  - Thematic connection: Idealism; American Dream as quest; illusion vs. reality.
+- **Daisy gleaming like silver** [Simile]
+  - Quote: "Daisy, gleaming like silver, safe and proud above the hot struggles of the poor" (Ch. VIII, early ~l.5302)
+  - Literal meaning: Daisy compared to shining silver elevated above toil.
+  - Figurative meaning: Wealth shields and elevates her; class insulation.
+  - Thematic connection: Wealth/class divide; aspiration.
+- **Eyes as God** [Symbol]
+  - Quote: "God sees everything," said Wilson, staring at Eckleburg’s billboard (Ch. VIII, mid ~l.5676-5679)
+  - Literal meaning: Wilson conflates billboard eyes with divine gaze.
+  - Figurative meaning: Desperate search for moral meaning amid emptiness; hollow god of consumerism.
+  - Thematic connection: Moral judgment; illusion of oversight; spiritual void.
+- **Ghosts breathing dreams like air** [Metaphor]
+  - Quote: "a new world, material without being real, where poor ghosts, breathing dreams like air, drifted" (Ch. VIII, late ~l.5734)
+  - Literal meaning: World described as unreal space of drifting dream-breathers.
+  - Figurative meaning: Characters sustain themselves on illusions; materialism lacks substance.
+  - Thematic connection: Illusion vs. reality; American Dream’s emptiness.
+
+## Chapter IX
+- **Careless people smashing things** [Metaphor]
+  - Quote: "They were careless people, Tom and Daisy—they smashed up things and creatures and then retreated back into their money" (Ch. IX, mid ~l.6366)
+  - Literal meaning: Tom and Daisy likened to destructive forces hiding behind wealth.
+  - Figurative meaning: Privilege enables harm without accountability.
+  - Thematic connection: Wealth/class immunity; moral decay.
+- **Fresh green breast of the new world** [Metaphor]
+  - Quote: "a fresh, green breast of the new world" (Ch. IX, late ~l.6405)
+  - Literal meaning: America envisioned as a living, green torso when first seen by sailors.
+  - Figurative meaning: Original promise and innocence of America before exploitation.
+  - Thematic connection: American Dream origins; loss of innocence; time.
+- **Green light / orgiastic future** [Symbol/Extended]
+  - Quote: "Gatsby believed in the green light, the orgiastic future that year by year recedes before us" (Ch. IX, late ~l.6422)
+  - Literal meaning: Persistent belief in the light representing future fulfillment.
+  - Figurative meaning: Endless deferral of the dream; hope perpetually out of reach.
+  - Thematic connection: American Dream; time; aspiration.
+- **Boats against the current** [Metaphor]
+  - Quote: "So we beat on, boats against the current, borne back ceaselessly into the past" (Ch. IX, end ~l.6427)
+  - Literal meaning: Boats struggling upriver but pushed backward.
+  - Figurative meaning: Human effort thwarted by time and history; inability to escape past.
+  - Thematic connection: Time; futility of the dream; memory vs. progress.
+
+## Thematic Summary (grouped)
+- **American Dream & Aspiration**: Green light (Ch. I, V, IX); city’s "first wild promise" (Ch. IV); Gatsby’s Platonic self and grail quest (Ch. VI, VIII); final "boats against the current" (Ch. IX) all show desire chasing a receding horizon.
+- **Wealth & Class Performance**: Eggs as fragile shells (Ch. I); voice "full of money" and silver idol imagery (Ch. VII-VIII); Daisy shining above "hot struggles" (Ch. VIII); guests as moths around glitter (Ch. III) — wealth as lure and armor.
+- **Moral Decay & Judgment**: Valley of ashes and ash-men (Ch. II); Eckleburg eyes as hollow god (Ch. II & VIII); "careless people" smashing things (Ch. IX) — absence of true accountability.
+- **Illusion vs. Reality**: Colossal vitality of Gatsby’s illusion and ghostly heart (Ch. V); universe of gaudiness on a fairy’s wing (Ch. VI); "material without being real" ghost-world (Ch. VIII); Nick "within and without" (Ch. II) — the novel exposes lives built on fantasy.
+- **Time & Irreversibility**: Defunct clock and vigil "watching over nothing" (Ch. V, VII); "drove on toward death" (Ch. VII); "borne back ceaselessly into the past" (Ch. IX) — attempts to stop or reverse time collapse.
+- **Recurring Symbols**: Green light (hope/distance), Eyes of Eckleburg (judgment/void), Valley of Ashes (moral ruin), Weather (heat in Ch. VII) and silver/gold color imagery mark shifting emotional climates and class shimmer.
