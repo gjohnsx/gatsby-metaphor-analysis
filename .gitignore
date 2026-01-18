@@ -8,3 +8,5 @@ Thumbs.db
 *~
 
 # Build artifacts (PDFs are committed intentionally)
+
+.env.local

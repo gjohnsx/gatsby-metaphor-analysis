@@ -1,76 +1,81 @@
-# Metaphor and Meaning in *The Great Gatsby*: A Literary Analysis
+# Metaphor Analysis of *The Great Gatsby*: An AI Orchestration Demo
 
-## Overview
+## What This Is
 
-This repository contains a comprehensive literary analysis of F. Scott Fitzgerald's *The Great Gatsby* (1925), focusing on the novel's rich metaphorical language and symbolic imagery. The analysis explores how Fitzgerald uses metaphor to articulate themes of aspiration, disillusionment, moral decay, and the American Dream.
+This repository demonstrates AI-assisted literary analysis: a rigorous essay on metaphors in *The Great Gatsby*, produced through an orchestrated pipeline of Claude Code skills.
 
-## Contents
-
-```
-├── essay/
-│   ├── analysis.md              # Full 10-page essay
-│   ├── analysis.pdf             # PDF export for formal submission
-│   └── executive-summary.md     # 200-word summary
-├── translations/
-│   ├── spanish/
-│   │   ├── analysis-es.md
-│   │   ├── analysis-es.pdf
-│   │   └── executive-summary-es.md
-│   └── mandarin/
-│       ├── analysis-zh.md
-│       ├── analysis-zh.pdf
-│       └── executive-summary-zh.md
-├── references/
-│   └── bibliography.md          # Works cited (MLA format)
-└── methodology.md               # Notes on approach and process
-```
-
-## Approach
-
-This analysis examines five major metaphorical systems in the novel:
-
-1. **The Green Light** — Hope, desire, and the perpetually receding American Dream
-2. **The Eyes of Doctor T.J. Eckleburg** — Moral judgment, absent divinity, and surveillance
-3. **The Valley of Ashes** — Industrial waste as moral landscape
-4. **Weather and Seasons** — Atmospheric conditions as emotional barometer
-5. **Color Symbolism** — The semantic weight of green, white, gold, and grey
-
-Each metaphor is examined through close textual reading, with attention to how these symbols interact and reinforce the novel's thematic concerns.
-
-## On the Use of AI Tools
-
-This project was developed with assistance from AI language models. In the interest of transparency:
-
-**What AI contributed:**
-- Research assistance and source identification
-- Draft generation and structural suggestions
-- Translation of materials into Spanish and Mandarin
-- Formatting and documentation
-
-**What I contributed:**
-- Direction and editorial judgment
-- Verification of textual citations against the source
-- Quality control and coherence editing
-- Cross-checking translations via back-translation
-- Final approval of all content
-
-This workflow mirrors the responsible AI integration increasingly expected in professional environments: leveraging AI capabilities while maintaining human accountability for accuracy and quality.
-
-For more details on the verification process, see [methodology.md](methodology.md).
-
-## Why This Format?
-
-A GitHub repository was chosen for this submission because:
-
-- **Accessibility** — Materials are easily shareable via a single link
-- **Professionalism** — Demonstrates familiarity with version control and documentation standards
-- **Transparency** — Full visibility into project structure and methodology
-- **Practicality** — PDF exports are provided for traditional reading/printing
-
-## Citation
-
-All quotations from *The Great Gatsby* reference the Scribner trade paperback edition (2004). Scholarly sources are cited in MLA format in the bibliography.
+The point isn't just the essay—it's **the process**: how to orchestrate multiple AI phases, each with a specific purpose, with human direction and full transparency.
 
 ---
 
-*Prepared as supplementary application material for the Treasury AI Specialist position.*
+## The Workflow
+
+### Phase 1: Methodology Research (ChatGPT 5.2 Pro)
+
+Started by asking ChatGPT 5.2 Pro: *"What's the most academically sound method for analyzing metaphors in literature?"*
+
+After 16 minutes of reasoning, it recommended:
+1. **MIP/MIPVU** (Metaphor Identification Procedure) — a research-tested protocol for identifying metaphorical language
+2. **Conceptual Metaphor Theory + historical context** — for interpretation
+
+This established a defensible scholarly framework.
+
+### Phase 2: Requirements Interview (Claude + `/spec-interview`)
+
+Used Claude Code's [`/spec-interview`](.claude/skills/spec-interview/SKILL.md) skill to capture implementation decisions:
+- Sampling strategy (all 9 chapters vs. subset)
+- Automation level (human-in-the-loop vs. fully automated)
+- Output formats (markdown essay, PDF, translations)
+- Skill architecture
+
+**Output**: [`MIP-PIPELINE-SPEC.md`](MIP-PIPELINE-SPEC.md)
+
+### Phase 3: Essay Pipeline Execution (Claude Code)
+
+TBD
+
+---
+
+## Repository Structure
+
+```
+├── .claude/skills/           # Skill definitions (6 skills)
+│   ├── research-gatsby/
+│   ├── outline-essay/
+│   ├── draft-essay/
+│   ├── verify-essay/
+│   ├── translate-essay/
+│   └── verify-translation/
+├── book/chapters/            # Great Gatsby text by chapter (source)
+├── essay/
+│   ├── analysis.md           # Main essay (2,847 words)
+│   ├── executive-summary.md  # 200-word summary
+│   └── verification-report.md
+├── translations/
+│   ├── analysis-spanish.md
+│   ├── analysis-mandarin.md
+│   └── translation-verification.md
+├── research-notes.md         # Research phase output
+├── outline.md                # Essay structure with word budget
+├── MIP-PIPELINE-SPEC.md      # Original technical specification
+├── CLAUDE.md                 # Project instructions for Claude
+└── README.md                 # This file
+```
+
+---
+
+## Why This Approach
+
+This workflow demonstrates responsible AI integration:
+
+1. **Right tool for each task** — Deep reasoning (ChatGPT 5.2 Pro) for methodology; structured execution (Claude Code skills) for pipeline
+2. **Human accountability** — I made the decisions; AI executed phases
+3. **Full transparency** — Every step documented, outputs verifiable
+4. **Reproducible** — Skills are code; anyone can examine and re-run them
+5. **Verification built in** — Quotes checked against source text; translations back-translated
+
+The goal isn't to hide AI involvement—it's to show AI used *well*.
+
+---
+
+*Prepared as supplementary material for the Treasury AI Specialist position.*

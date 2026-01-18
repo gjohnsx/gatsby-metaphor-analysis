@@ -1,10 +1,6 @@
-# CLAUDE.md
+# Gatsby Metaphor Analysis
 
-This file provides guidance to Claude Code when working in this repository.
-
-## Project Purpose
-
-Literary analysis of *The Great Gatsby* for a Treasury AI Specialist job application. Demonstrates responsible AI-assisted work with full transparency about methodology, using a skills-based pipeline architecture.
+Literary analysis of *The Great Gatsby* for a Treasury AI Specialist job application. Demonstrates responsible AI-assisted work with full transparency, using a skills-based pipeline.
 
 ## Skills Pipeline
 
@@ -42,14 +38,6 @@ Skills are defined in `.claude/skills/`. See [ORCHESTRATION.md](ORCHESTRATION.md
 
 ## Commands
 
-Run skills in sequence:
-```
-/research-gatsby
-/outline-essay
-/draft-essay
-/verify-essay
-/translate-essay
-/verify-translation
-```
+Run skills in sequence: `/research-gatsby` → `/outline-essay` → `/draft-essay` → `/verify-essay` → `/translate-essay` → `/verify-translation`
 
-Generate PDFs: `pandoc analysis.md -o analysis.pdf`
+Generate PDFs: `pandoc essay/analysis.md -o essay/analysis.pdf`
