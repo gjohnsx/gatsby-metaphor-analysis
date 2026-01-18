@@ -1,0 +1,193 @@
+{
+  "chapter": 6,
+  "total_metaphors": 11,
+  "annotations": [
+    {
+      "id": "ch6-001",
+      "location": {
+        "chapter": 6,
+        "paragraph": 3,
+        "quote": "Jay Gatsby of West Egg, Long Island, sprang from his Platonic conception of himself"
+      },
+      "lexical_unit": "sprang from his Platonic conception",
+      "contextual_meaning": "Gatsby invented himself from an ideal form in his imagination, self-created from pure aspiration",
+      "basic_meaning": "originated from an abstract philosophical idea",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHILOSOPHY/IDEALISM",
+      "target_domain": "SELF-CREATION",
+      "cmt_mapping": "IDENTITY IS SELF-CREATION",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch6-002",
+      "location": {
+        "chapter": 6,
+        "paragraph": 3,
+        "quote": "He was a son of God—a phrase which, if it means anything, means just that—and he must be about His Father's business"
+      },
+      "lexical_unit": "son of God",
+      "contextual_meaning": "Gatsby sees himself as divinely appointed to pursue a transcendent destiny",
+      "basic_meaning": "religious reference to Jesus Christ",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "RELIGION/DIVINITY",
+      "target_domain": "SELF-CONCEPTION",
+      "cmt_mapping": "AMBITION IS DIVINE MISSION",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch6-003",
+      "location": {
+        "chapter": 6,
+        "paragraph": 3,
+        "quote": "the service of a vast, vulgar, and meretricious beauty"
+      },
+      "lexical_unit": "meretricious beauty",
+      "contextual_meaning": "Gatsby devotes himself to a showy, superficially attractive vision that is ultimately false",
+      "basic_meaning": "beauty that is gaudy and deceptively attractive like a prostitute's allure",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PROSTITUTION/FALSENESS",
+      "target_domain": "MATERIAL ASPIRATION",
+      "cmt_mapping": "THE AMERICAN DREAM IS FALSE BEAUTY",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch6-004",
+      "location": {
+        "chapter": 6,
+        "paragraph": 5,
+        "quote": "A universe of ineffable gaudiness spun itself out in his brain"
+      },
+      "lexical_unit": "universe of ineffable gaudiness",
+      "contextual_meaning": "Gatsby's imagination contains entire worlds of indescribable splendor and excess",
+      "basic_meaning": "a cosmos of unspeakable showiness",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "COSMIC SPACE",
+      "target_domain": "IMAGINATION",
+      "cmt_mapping": "IMAGINATION IS A UNIVERSE",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch6-005",
+      "location": {
+        "chapter": 6,
+        "paragraph": 5,
+        "quote": "the rock of the world was founded securely on a fairy's wing"
+      },
+      "lexical_unit": "rock of the world founded on a fairy's wing",
+      "contextual_meaning": "reality is unstable, built on fantasy and illusion rather than solid ground",
+      "basic_meaning": "the solid earth resting on delicate magical creature's appendage",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "FANTASY/FAIRY TALE",
+      "target_domain": "REALITY/FOUNDATION",
+      "cmt_mapping": "REALITY IS BUILT ON DREAMS",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch6-006",
+      "location": {
+        "chapter": 6,
+        "paragraph": 27,
+        "quote": "She was appalled by West Egg, this unprecedented 'place' that Broadway had begotten upon a Long Island fishing village"
+      },
+      "lexical_unit": "Broadway had begotten",
+      "contextual_meaning": "new money culture has illegitimately spawned West Egg, like an illicit offspring",
+      "basic_meaning": "to procreate or father",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "REPRODUCTION/ILLEGITIMACY",
+      "target_domain": "CULTURAL CREATION",
+      "cmt_mapping": "CULTURAL CHANGE IS ILLEGITIMATE BIRTH",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch6-007",
+      "location": {
+        "chapter": 6,
+        "paragraph": 27,
+        "quote": "its raw vigour that chafed under the old euphemisms"
+      },
+      "lexical_unit": "raw vigour that chafed",
+      "contextual_meaning": "new money's crude energy irritates and wears against old money's polite pretenses",
+      "basic_meaning": "to make sore by rubbing",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL FRICTION",
+      "target_domain": "CLASS CONFLICT",
+      "cmt_mapping": "CLASS TENSION IS PHYSICAL FRICTION",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch6-008",
+      "location": {
+        "chapter": 6,
+        "paragraph": 31,
+        "quote": "Can't repeat the past? Why of course you can!"
+      },
+      "lexical_unit": "repeat the past",
+      "contextual_meaning": "Gatsby believes time can be reversed, that he can return to a previous moment",
+      "basic_meaning": "to do again what was done before",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "SPATIAL RETURN",
+      "target_domain": "TEMPORAL REVERSAL",
+      "cmt_mapping": "TIME IS SPACE",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch6-009",
+      "location": {
+        "chapter": 6,
+        "paragraph": 31,
+        "quote": "as if the past were lurking here in the shadow of his house, just out of reach of his hand"
+      },
+      "lexical_unit": "past were lurking",
+      "contextual_meaning": "the past is personified as a creature hiding nearby, waiting to be caught",
+      "basic_meaning": "to wait in concealment, usually with sinister intent",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "HUNTING/HIDING",
+      "target_domain": "TIME",
+      "cmt_mapping": "THE PAST IS A HIDING CREATURE",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch6-010",
+      "location": {
+        "chapter": 6,
+        "paragraph": 34,
+        "quote": "the blocks of the sidewalks really formed a ladder and mounted to a secret place above the trees"
+      },
+      "lexical_unit": "sidewalks formed a ladder",
+      "contextual_meaning": "Gatsby perceives mundane reality as a path to transcendence, a stairway to his dream",
+      "basic_meaning": "paving stones arranged as climbing rungs",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "VERTICAL ASCENT",
+      "target_domain": "ASPIRATION",
+      "cmt_mapping": "ASPIRATION IS CLIMBING",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch6-011",
+      "location": {
+        "chapter": 6,
+        "paragraph": 34,
+        "quote": "he could suck on the pap of life, gulp down the incomparable milk of wonder"
+      },
+      "lexical_unit": "pap of life / milk of wonder",
+      "contextual_meaning": "life offers nourishment like a mother's breast; wonder sustains like milk",
+      "basic_meaning": "soft food for infants; liquid from mammary glands",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "NURSING/NOURISHMENT",
+      "target_domain": "EXPERIENCE/WONDER",
+      "cmt_mapping": "EXPERIENCE IS NOURISHMENT",
+      "function": ["theme"]
+    }
+  ]
+}

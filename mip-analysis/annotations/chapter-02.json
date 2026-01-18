@@ -1,0 +1,176 @@
+{
+  "chapter": 2,
+  "total_metaphors": 10,
+  "annotations": [
+    {
+      "id": "ch2-001",
+      "location": {
+        "chapter": 2,
+        "paragraph": 1,
+        "quote": "This is a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens"
+      },
+      "lexical_unit": "valley of ashes",
+      "contextual_meaning": "a desolate industrial wasteland representing moral and social decay",
+      "basic_meaning": "a geographical depression filled with burnt residue",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL WASTE/ASH",
+      "target_domain": "MORAL/SOCIAL DECAY",
+      "cmt_mapping": "MORAL DECAY IS PHYSICAL WASTE",
+      "function": ["theme", "setting"]
+    },
+    {
+      "id": "ch2-002",
+      "location": {
+        "chapter": 2,
+        "paragraph": 1,
+        "quote": "ashes take the forms of houses and chimneys and rising smoke and, finally, with a transcendent effort, of ash-grey men"
+      },
+      "lexical_unit": "ash-grey men",
+      "contextual_meaning": "the workers are dehumanized, becoming indistinguishable from the waste they work in",
+      "basic_meaning": "men covered in or colored like ash",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL WASTE",
+      "target_domain": "HUMAN IDENTITY",
+      "cmt_mapping": "DEHUMANIZATION IS BECOMING WASTE",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch2-003",
+      "location": {
+        "chapter": 2,
+        "paragraph": 2,
+        "quote": "the eyes of Doctor T. J. Eckleburg are blue and gigantic—their retinas are one yard high"
+      },
+      "lexical_unit": "eyes of Doctor T. J. Eckleburg",
+      "contextual_meaning": "the billboard eyes suggest divine judgment or the empty gaze of a godless society watching over moral wasteland",
+      "basic_meaning": "painted advertisement for an optometrist",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "WATCHING/SURVEILLANCE",
+      "target_domain": "MORAL JUDGMENT",
+      "cmt_mapping": "MORAL JUDGMENT IS WATCHING",
+      "function": ["theme", "setting"]
+    },
+    {
+      "id": "ch2-004",
+      "location": {
+        "chapter": 2,
+        "paragraph": 2,
+        "quote": "his eyes, dimmed a little by many paintless days, under sun and rain, brood on over the solemn dumping ground"
+      },
+      "lexical_unit": "brood on",
+      "contextual_meaning": "the eyes seem to contemplate with dark concern the moral wasteland below",
+      "basic_meaning": "to sit on eggs to hatch them; to think moodily",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "CONTEMPLATION/DWELLING",
+      "target_domain": "MORAL WITNESS",
+      "cmt_mapping": "WITNESSING IS BROODING",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch2-005",
+      "location": {
+        "chapter": 2,
+        "paragraph": 10,
+        "quote": "walking through her husband as if he were a ghost"
+      },
+      "lexical_unit": "walking through",
+      "contextual_meaning": "Myrtle treats George as if he were invisible, insignificant, already dead to her",
+      "basic_meaning": "physically passing through an intangible entity",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "PHYSICAL TRANSPARENCY",
+      "target_domain": "SOCIAL INVISIBILITY",
+      "cmt_mapping": "INSIGNIFICANCE IS TRANSPARENCY",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch2-006",
+      "location": {
+        "chapter": 2,
+        "paragraph": 10,
+        "quote": "there was an immediately perceptible vitality about her as if the nerves of her body were continually smouldering"
+      },
+      "lexical_unit": "nerves smouldering",
+      "contextual_meaning": "Myrtle's intense energy and desire burn just beneath the surface",
+      "basic_meaning": "burning slowly without flame",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "FIRE/BURNING",
+      "target_domain": "DESIRE/VITALITY",
+      "cmt_mapping": "DESIRE IS FIRE",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch2-007",
+      "location": {
+        "chapter": 2,
+        "paragraph": 12,
+        "quote": "A white ashen dust veiled his dark suit and his pale hair as it veiled everything in the vicinity"
+      },
+      "lexical_unit": "ashen dust veiled",
+      "contextual_meaning": "the waste literally covers and conceals George, showing how the moral wasteland consumes him",
+      "basic_meaning": "fine particles of burnt material covering surfaces",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL WASTE",
+      "target_domain": "IDENTITY ERASURE",
+      "cmt_mapping": "LOSS OF SELF IS BEING COVERED IN WASTE",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch2-008",
+      "location": {
+        "chapter": 2,
+        "paragraph": 35,
+        "quote": "as she expanded the room grew smaller around her"
+      },
+      "lexical_unit": "expanded",
+      "contextual_meaning": "Myrtle's assumed persona and pretensions grow as she performs her fantasy of wealth",
+      "basic_meaning": "to increase in size or volume",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL SIZE",
+      "target_domain": "SOCIAL PERFORMANCE",
+      "cmt_mapping": "SOCIAL PRETENSION IS EXPANSION",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch2-009",
+      "location": {
+        "chapter": 2,
+        "paragraph": 50,
+        "quote": "I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life"
+      },
+      "lexical_unit": "within and without",
+      "contextual_meaning": "Nick experiences simultaneous participation and detachment from the scene",
+      "basic_meaning": "inside and outside at the same time",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "SPATIAL POSITION",
+      "target_domain": "PSYCHOLOGICAL STATE",
+      "cmt_mapping": "EMOTIONAL AMBIVALENCE IS SPATIAL LIMINALITY",
+      "function": ["characterization", "narrative"]
+    },
+    {
+      "id": "ch2-010",
+      "location": {
+        "chapter": 2,
+        "paragraph": 55,
+        "quote": "I lay down and cried to beat the band all afternoon"
+      },
+      "lexical_unit": "beat the band",
+      "contextual_meaning": "Myrtle cried extremely hard, with great intensity",
+      "basic_meaning": "to exceed or outdo something",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "MUSICAL COMPETITION",
+      "target_domain": "INTENSITY OF EMOTION",
+      "cmt_mapping": "EMOTIONAL INTENSITY IS COMPETITION",
+      "function": ["characterization"]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "chapter": 9,
+  "total_metaphors": 12,
+  "annotations": [
+    {
+      "id": "ch9-001",
+      "location": {
+        "chapter": 9,
+        "paragraph": 3,
+        "quote": "no one else was interested—interested, I mean, with that intense personal interest to which everyone has some vague right at the end"
+      },
+      "lexical_unit": "vague right at the end",
+      "contextual_meaning": "every person deserves someone to care about them at death, a human entitlement Gatsby nearly lacks",
+      "basic_meaning": "an unclear claim to something at conclusion",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LEGAL RIGHTS",
+      "target_domain": "HUMAN DIGNITY",
+      "cmt_mapping": "HUMAN CONNECTION IS A RIGHT",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-002",
+      "location": {
+        "chapter": 9,
+        "paragraph": 26,
+        "quote": "I raised him up out of nothing, right out of the gutter"
+      },
+      "lexical_unit": "out of nothing / out of the gutter",
+      "contextual_meaning": "Wolfshiem claims to have created Gatsby from poverty and insignificance",
+      "basic_meaning": "from a state of non-existence; from a street drainage channel",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL LOW POSITION/WASTE",
+      "target_domain": "SOCIAL STATUS",
+      "cmt_mapping": "LOW STATUS IS LOW PHYSICAL POSITION",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch9-003",
+      "location": {
+        "chapter": 9,
+        "paragraph": 41,
+        "quote": "They were careless people, Tom and Daisy—they smashed up things and creatures and then retreated back into their money"
+      },
+      "lexical_unit": "smashed up / retreated into their money",
+      "contextual_meaning": "the wealthy destroy carelessly and use their wealth as a fortress of protection",
+      "basic_meaning": "to break violently; to withdraw into currency",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "DESTRUCTION/FORTRESS",
+      "target_domain": "MORAL BEHAVIOR",
+      "cmt_mapping": "WEALTH IS A PROTECTIVE FORTRESS",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch9-004",
+      "location": {
+        "chapter": 9,
+        "paragraph": 41,
+        "quote": "let other people clean up the mess they had made"
+      },
+      "lexical_unit": "clean up the mess",
+      "contextual_meaning": "the wealthy leave consequences for others to manage, never facing accountability",
+      "basic_meaning": "to tidy a disorderly area",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "CLEANING/WASTE",
+      "target_domain": "MORAL ACCOUNTABILITY",
+      "cmt_mapping": "MORAL DAMAGE IS PHYSICAL MESS",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-005",
+      "location": {
+        "chapter": 9,
+        "paragraph": 43,
+        "quote": "that huge incoherent failure of a house"
+      },
+      "lexical_unit": "incoherent failure",
+      "contextual_meaning": "Gatsby's mansion now represents the meaninglessness of his aspirations",
+      "basic_meaning": "lacking logical connection; unsuccessful attempt",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "COMMUNICATION/LANGUAGE",
+      "target_domain": "ARCHITECTURE",
+      "cmt_mapping": "BUILDINGS EXPRESS MEANING",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-006",
+      "location": {
+        "chapter": 9,
+        "paragraph": 44,
+        "quote": "the old island here that flowered once for Dutch sailors' eyes—a fresh, green breast of the new world"
+      },
+      "lexical_unit": "fresh, green breast",
+      "contextual_meaning": "America appears as a maternal, nurturing body offering itself to the first European viewers",
+      "basic_meaning": "the chest of a woman, colored green",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "FEMALE BODY",
+      "target_domain": "LANDSCAPE/AMERICA",
+      "cmt_mapping": "AMERICA IS A NURTURING MOTHER",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-007",
+      "location": {
+        "chapter": 9,
+        "paragraph": 44,
+        "quote": "man must have held his breath in the presence of this continent, compelled into an aesthetic contemplation he neither understood nor desired"
+      },
+      "lexical_unit": "held his breath",
+      "contextual_meaning": "the first moment of wonder at America was so overwhelming it suspended normal life functions",
+      "basic_meaning": "to stop breathing temporarily",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "RESPIRATION",
+      "target_domain": "WONDER/AWE",
+      "cmt_mapping": "AWE IS SUSPENSION OF BREATH",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-008",
+      "location": {
+        "chapter": 9,
+        "paragraph": 45,
+        "quote": "Gatsby believed in the green light, the orgiastic future that year by year recedes before us"
+      },
+      "lexical_unit": "green light / orgiastic future",
+      "contextual_meaning": "the green light symbolizes the promise of the American Dream, always beckoning but never attainable",
+      "basic_meaning": "a small illumination of green color; ecstatic time to come",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT",
+      "target_domain": "HOPE/AMERICAN DREAM",
+      "cmt_mapping": "DESIRE IS LIGHT",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-009",
+      "location": {
+        "chapter": 9,
+        "paragraph": 45,
+        "quote": "It eluded us then, but that's no matter—tomorrow we will run faster, stretch out our arms further"
+      },
+      "lexical_unit": "run faster / stretch out arms",
+      "contextual_meaning": "we believe increased effort will allow us to grasp what always escapes us",
+      "basic_meaning": "to move legs more quickly; to extend limbs",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL PURSUIT",
+      "target_domain": "ASPIRATION",
+      "cmt_mapping": "ASPIRATION IS PHYSICAL REACHING",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-010",
+      "location": {
+        "chapter": 9,
+        "paragraph": 45,
+        "quote": "So we beat on, boats against the current, borne back ceaselessly into the past"
+      },
+      "lexical_unit": "boats against the current",
+      "contextual_meaning": "we struggle forward but are inevitably carried backward by the force of time and history",
+      "basic_meaning": "watercraft moving against water flow",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "WATER/NAVIGATION",
+      "target_domain": "LIFE/TIME",
+      "cmt_mapping": "LIFE IS A JOURNEY AGAINST THE CURRENT",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-011",
+      "location": {
+        "chapter": 9,
+        "paragraph": 45,
+        "quote": "borne back ceaselessly into the past"
+      },
+      "lexical_unit": "borne back into the past",
+      "contextual_meaning": "we are carried backward in time despite our efforts to move forward",
+      "basic_meaning": "physically transported to a previous location",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "SPATIAL MOVEMENT",
+      "target_domain": "TEMPORAL REGRESSION",
+      "cmt_mapping": "TIME IS SPACE",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch9-012",
+      "location": {
+        "chapter": 9,
+        "paragraph": 44,
+        "quote": "the dark fields of the republic rolled on under the night"
+      },
+      "lexical_unit": "dark fields of the republic",
+      "contextual_meaning": "America stretches into darkness, its promise obscured, its future uncertain",
+      "basic_meaning": "agricultural land lacking light in a democratic nation",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "DARKNESS/LANDSCAPE",
+      "target_domain": "AMERICAN FUTURE",
+      "cmt_mapping": "UNCERTAINTY IS DARKNESS",
+      "function": ["theme"]
+    }
+  ]
+}

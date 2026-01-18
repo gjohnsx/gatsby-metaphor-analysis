@@ -1,0 +1,176 @@
+{
+  "chapter": 8,
+  "total_metaphors": 10,
+  "annotations": [
+    {
+      "id": "ch8-001",
+      "location": {
+        "chapter": 8,
+        "paragraph": 1,
+        "quote": "I tossed half-sick between grotesque reality and savage, frightening dreams"
+      },
+      "lexical_unit": "tossed between",
+      "contextual_meaning": "Nick is caught in liminal space between waking horror and nightmare, unable to rest in either",
+      "basic_meaning": "to be thrown back and forth",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL MOTION",
+      "target_domain": "PSYCHOLOGICAL STATE",
+      "cmt_mapping": "MENTAL TURMOIL IS PHYSICAL TOSSING",
+      "function": ["narrative"]
+    },
+    {
+      "id": "ch8-002",
+      "location": {
+        "chapter": 8,
+        "paragraph": 2,
+        "quote": "There was an inexplicable amount of dust everywhere, and the rooms were musty"
+      },
+      "lexical_unit": "dust everywhere / musty",
+      "contextual_meaning": "Gatsby's house is already decaying, covered in waste, as if already abandoned",
+      "basic_meaning": "fine particles settling on surfaces; stale smell from lack of air",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL DECAY/WASTE",
+      "target_domain": "MORAL/SOCIAL DECLINE",
+      "cmt_mapping": "DECLINE IS ACCUMULATION OF DUST",
+      "function": ["theme", "setting"]
+    },
+    {
+      "id": "ch8-003",
+      "location": {
+        "chapter": 8,
+        "paragraph": 3,
+        "quote": "'Jay Gatsby' had broken up like glass against Tom's hard malice"
+      },
+      "lexical_unit": "broken up like glass",
+      "contextual_meaning": "Gatsby's constructed identity shattered when confronted with Tom's brutal reality",
+      "basic_meaning": "fragmented into pieces like broken glass",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "FRAGILE MATERIAL",
+      "target_domain": "CONSTRUCTED IDENTITY",
+      "cmt_mapping": "IDENTITY IS A FRAGILE CONSTRUCTION",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch8-004",
+      "location": {
+        "chapter": 8,
+        "paragraph": 8,
+        "quote": "Daisy, gleaming like silver, safe and proud above the hot struggles of the poor"
+      },
+      "lexical_unit": "gleaming like silver",
+      "contextual_meaning": "Daisy shines with wealth's cold beauty, elevated above common suffering",
+      "basic_meaning": "reflecting light like polished metal",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "PRECIOUS METAL/LIGHT",
+      "target_domain": "WEALTH/STATUS",
+      "cmt_mapping": "WEALTH IS METALLIC RADIANCE",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch8-005",
+      "location": {
+        "chapter": 8,
+        "paragraph": 10,
+        "quote": "he had committed himself to the following of a grail"
+      },
+      "lexical_unit": "following of a grail",
+      "contextual_meaning": "Gatsby's pursuit of Daisy becomes a sacred quest, like knights seeking the Holy Grail",
+      "basic_meaning": "pursuing the cup used at the Last Supper, object of medieval quests",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "RELIGIOUS QUEST",
+      "target_domain": "ROMANTIC PURSUIT",
+      "cmt_mapping": "LOVE IS A SACRED QUEST",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch8-006",
+      "location": {
+        "chapter": 8,
+        "paragraph": 16,
+        "quote": "the grey-turning, gold-turning light"
+      },
+      "lexical_unit": "grey-turning, gold-turning",
+      "contextual_meaning": "dawn transforms darkness to light, but the gold is temporary, fading",
+      "basic_meaning": "light changing from grey to golden as the sun rises",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT/COLOR",
+      "target_domain": "HOPE/TIME",
+      "cmt_mapping": "TIME IS CHANGING LIGHT",
+      "function": ["setting", "theme"]
+    },
+    {
+      "id": "ch8-007",
+      "location": {
+        "chapter": 8,
+        "paragraph": 21,
+        "quote": "He stretched out his hand desperately as if to snatch only a wisp of air, to save a fragment of the spot that she had made lovely for him"
+      },
+      "lexical_unit": "snatch a wisp of air",
+      "contextual_meaning": "Gatsby tries to grasp the intangible past, to hold onto what cannot be held",
+      "basic_meaning": "to grab a small current of air",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL GRASPING",
+      "target_domain": "TEMPORAL RECOVERY",
+      "cmt_mapping": "THE PAST IS SOMETHING TO GRASP",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch8-008",
+      "location": {
+        "chapter": 8,
+        "paragraph": 21,
+        "quote": "he knew that he had lost that part of it, the freshest and the best, forever"
+      },
+      "lexical_unit": "freshest and best",
+      "contextual_meaning": "the most vital, living part of his experience has passed beyond recovery",
+      "basic_meaning": "most recent and highest quality",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "FRESHNESS/QUALITY",
+      "target_domain": "TEMPORAL EXPERIENCE",
+      "cmt_mapping": "TIME DEGRADES EXPERIENCE",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch8-009",
+      "location": {
+        "chapter": 8,
+        "paragraph": 40,
+        "quote": "poor ghosts, breathing dreams like air, drifted fortuitously about"
+      },
+      "lexical_unit": "breathing dreams like air",
+      "contextual_meaning": "people sustain themselves on illusions rather than reality",
+      "basic_meaning": "inhaling fantasies as if they were oxygen",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "RESPIRATION",
+      "target_domain": "LIVING ON ILLUSION",
+      "cmt_mapping": "DREAMS ARE LIFE-SUSTAINING AIR",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch8-010",
+      "location": {
+        "chapter": 8,
+        "paragraph": 41,
+        "quote": "a thin red circle in the water"
+      },
+      "lexical_unit": "thin red circle",
+      "contextual_meaning": "Gatsby's blood traces a geometric pattern in the pool, marking his death with terrible precision",
+      "basic_meaning": "a round shape of diluted blood",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "GEOMETRY/BLOOD",
+      "target_domain": "DEATH",
+      "cmt_mapping": "DEATH IS A MARK IN WATER",
+      "function": ["narrative"]
+    }
+  ]
+}

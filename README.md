@@ -30,36 +30,55 @@ Used Claude Code's [`/spec-interview`](.claude/skills/spec-interview/SKILL.md) s
 
 **Output**: [`MIP-PIPELINE-SPEC.md`](MIP-PIPELINE-SPEC.md)
 
-### Phase 3: Essay Pipeline Execution (Claude Code)
+### Phase 3: MIP Pipeline Execution (Claude Code Orchestrator)
 
-TBD
+Executed a 7-phase systematic metaphor analysis pipeline:
+
+| Phase | Skill | Output | Description |
+|-------|-------|--------|-------------|
+| 1 | `/mip-research` | `research-notes.md` | Scholarly foundation, 4 seed CMT systems |
+| 2 | `/mip-annotate` | 9 JSON files | **Parallel annotation** — 9 subagents processed chapters concurrently |
+| 3 | `/mip-cluster` | `cmt-systems.json` | Clustered 100 metaphors into 4 conceptual systems |
+| 4 | `/mip-outline` | `outline.md` | Essay structure with word budgets |
+| 5 | `/mip-draft` | `analysis.md` | 3,422-word academic essay |
+| 6 | `/mip-verify` | `verification-report.md` | All 35 quotes verified against source text |
+| 7 | `/mip-pdf` | `analysis.html` | PDF-ready output |
+
+**Key result**: 100 metaphors identified, clustered into 4 CMT systems:
+- WEALTH IS PERFORMANCE (32%)
+- DESIRE IS LIGHT (28%)
+- MORAL DECAY IS PHYSICAL WASTE (22%)
+- TIME IS SPACE (18%)
 
 ---
 
 ## Repository Structure
 
 ```
-├── .claude/skills/           # Skill definitions (6 skills)
-│   ├── research-gatsby/
-│   ├── outline-essay/
-│   ├── draft-essay/
-│   ├── verify-essay/
-│   ├── translate-essay/
-│   └── verify-translation/
-├── book/chapters/            # Great Gatsby text by chapter (source)
-├── essay/
-│   ├── analysis.md           # Main essay (2,847 words)
-│   ├── executive-summary.md  # 200-word summary
-│   └── verification-report.md
-├── translations/
-│   ├── analysis-spanish.md
-│   ├── analysis-mandarin.md
-│   └── translation-verification.md
-├── research-notes.md         # Research phase output
-├── outline.md                # Essay structure with word budget
-├── MIP-PIPELINE-SPEC.md      # Original technical specification
-├── CLAUDE.md                 # Project instructions for Claude
-└── README.md                 # This file
+├── .claude/skills/              # Skill definitions
+│   ├── mip-pipeline/            # MIP analysis (7 phases)
+│   │   ├── mip-research/
+│   │   ├── mip-annotate/
+│   │   ├── mip-cluster/
+│   │   ├── mip-outline/
+│   │   ├── mip-draft/
+│   │   ├── mip-verify/
+│   │   └── mip-pdf/
+│   └── [original pipeline skills...]
+├── book/chapters/               # Source text (9 chapters)
+├── mip-analysis/                # ⭐ MIP Pipeline Output
+│   ├── research-notes.md        # Scholarly framework
+│   ├── annotations/             # 9 chapter JSON files (100 metaphors)
+│   ├── cmt-systems.json         # Clustered CMT analysis
+│   ├── cmt-summary.md           # Human-readable CMT summary
+│   ├── outline.md               # Essay structure
+│   └── essay/
+│       ├── analysis.md          # Main essay (3,422 words)
+│       ├── appendix.md          # 20-sample MIP annotations
+│       └── verification-report.md
+├── MIP-PIPELINE-SPEC.md         # Technical specification
+├── CLAUDE.md                    # Project instructions
+└── README.md
 ```
 
 ---
@@ -73,8 +92,40 @@ This workflow demonstrates responsible AI integration:
 3. **Full transparency** — Every step documented, outputs verifiable
 4. **Reproducible** — Skills are code; anyone can examine and re-run them
 5. **Verification built in** — Quotes checked against source text; translations back-translated
+6. **Scalable architecture** — The skills pattern can be adapted to other Treasury use cases (document analysis, policy review, compliance checking)
 
 The goal isn't to hide AI involvement—it's to show AI used *well*.
+
+---
+
+## Why This Demonstrates AI Readiness for Treasury
+
+This project directly addresses the **IT Specialist (AI)** role requirements:
+
+| Job Requirement | Demonstrated Here |
+|-----------------|-------------------|
+| **Implement AI solutions** (Selective Factor) | Orchestrated multi-phase pipeline with parallel subagent execution |
+| **Agile/DevSecOps practices** | Skills-based architecture with verification gates between phases |
+| **Attention to Detail** | Quote verification against source text; MIP/MIPVU scholarly protocol |
+| **Problem Solving** | Multi-model strategy: ChatGPT for methodology research → Claude for execution |
+| **Transparency & Accountability** | Every phase documented; human directed all decisions |
+
+### Multi-Model Orchestration Pattern
+
+```
+┌─────────────────────┐     ┌─────────────────────┐
+│   ChatGPT 5.2 Pro   │     │     Claude Code     │
+│  (Deep Reasoning)   │ ──▶ │  (Skill Execution)  │
+│                     │     │                     │
+│  "What methodology  │     │  7-phase pipeline   │
+│   is academically   │     │  with 9 parallel    │
+│   defensible?"      │     │  annotation agents  │
+└─────────────────────┘     └─────────────────────┘
+        16 min                    Automated
+       reasoning               with human gates
+```
+
+This mirrors enterprise AI deployment: **strategic reasoning** (policy, methodology) separated from **structured execution** (pipelines, automation).
 
 ---
 

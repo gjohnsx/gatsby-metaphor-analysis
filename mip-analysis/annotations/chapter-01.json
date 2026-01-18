@@ -1,0 +1,210 @@
+{
+  "chapter": 1,
+  "total_metaphors": 12,
+  "annotations": [
+    {
+      "id": "ch1-001",
+      "location": {
+        "chapter": 1,
+        "paragraph": 3,
+        "quote": "what foul dust floated in the wake of his dreams"
+      },
+      "lexical_unit": "foul dust",
+      "contextual_meaning": "the corrupt people and moral contamination that surrounded Gatsby's aspirations",
+      "basic_meaning": "unclean particles of matter suspended in air or water",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL WASTE",
+      "target_domain": "MORAL CORRUPTION",
+      "cmt_mapping": "MORAL CORRUPTION IS PHYSICAL WASTE",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch1-002",
+      "location": {
+        "chapter": 1,
+        "paragraph": 3,
+        "quote": "some heightened sensitivity to the promises of life, as if he were related to one of those intricate machines that register earthquakes ten thousand miles away"
+      },
+      "lexical_unit": "intricate machines that register earthquakes",
+      "contextual_meaning": "Gatsby's exceptional ability to detect and respond to possibilities and opportunities",
+      "basic_meaning": "seismograph instruments that measure distant seismic activity",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "MECHANICAL INSTRUMENT",
+      "target_domain": "HUMAN SENSITIVITY",
+      "cmt_mapping": "EMOTIONAL RECEPTIVITY IS MECHANICAL SENSITIVITY",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch1-003",
+      "location": {
+        "chapter": 1,
+        "paragraph": 5,
+        "quote": "Conduct may be founded on the hard rock or the wet marshes"
+      },
+      "lexical_unit": "hard rock / wet marshes",
+      "contextual_meaning": "moral behavior may be based on solid principles or unstable, shifting values",
+      "basic_meaning": "geological formations - solid stone versus soft, waterlogged ground",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "GEOLOGICAL FOUNDATION",
+      "target_domain": "MORAL PRINCIPLES",
+      "cmt_mapping": "MORALITY IS A BUILDING WITH FOUNDATIONS",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch1-004",
+      "location": {
+        "chapter": 1,
+        "paragraph": 8,
+        "quote": "Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe"
+      },
+      "lexical_unit": "warm centre / ragged edge",
+      "contextual_meaning": "the Middle West shifted from feeling like a place of belonging to feeling peripheral and insignificant",
+      "basic_meaning": "center versus outer boundary of a physical space",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "SPATIAL GEOGRAPHY",
+      "target_domain": "EMOTIONAL/SOCIAL SIGNIFICANCE",
+      "cmt_mapping": "IMPORTANCE IS CENTRALITY",
+      "function": ["setting", "characterization"]
+    },
+    {
+      "id": "ch1-005",
+      "location": {
+        "chapter": 1,
+        "paragraph": 14,
+        "quote": "they stood on my shelf in red and gold like new money from the mint, promising to unfold the shining secrets that only Midas and Morgan and Maecenas knew"
+      },
+      "lexical_unit": "shining secrets",
+      "contextual_meaning": "valuable financial knowledge that leads to wealth",
+      "basic_meaning": "hidden information that reflects light",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT/RADIANCE",
+      "target_domain": "VALUE/KNOWLEDGE",
+      "cmt_mapping": "VALUABLE KNOWLEDGE IS LIGHT",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch1-006",
+      "location": {
+        "chapter": 1,
+        "paragraph": 24,
+        "quote": "the lawn started at the beach and ran towards the front door for a quarter of a mile, jumping over sundials and brick walks and burning gardens"
+      },
+      "lexical_unit": "ran / jumping",
+      "contextual_meaning": "the lawn extended dynamically across the property",
+      "basic_meaning": "physical movement of a living creature",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "ANIMATE MOTION",
+      "target_domain": "LANDSCAPE EXTENSION",
+      "cmt_mapping": "LANDSCAPE IS A LIVING CREATURE",
+      "function": ["setting"]
+    },
+    {
+      "id": "ch1-007",
+      "location": {
+        "chapter": 1,
+        "paragraph": 26,
+        "quote": "It was a body capable of enormous leverage—a cruel body"
+      },
+      "lexical_unit": "cruel body",
+      "contextual_meaning": "Tom's physicality embodies and enables his brutality and dominance",
+      "basic_meaning": "cruelty is an attribute of character, not physical form",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "PHYSICAL FORM",
+      "target_domain": "MORAL CHARACTER",
+      "cmt_mapping": "CHARACTER IS EMBODIED",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch1-008",
+      "location": {
+        "chapter": 1,
+        "paragraph": 33,
+        "quote": "two young women were buoyed up as though upon an anchored balloon"
+      },
+      "lexical_unit": "buoyed up",
+      "contextual_meaning": "Daisy and Jordan appeared suspended, elevated, almost floating in their privilege",
+      "basic_meaning": "kept afloat by a buoyant object in water or air",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "FLOTATION",
+      "target_domain": "SOCIAL ELEVATION",
+      "cmt_mapping": "PRIVILEGE IS FLOTATION",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch1-009",
+      "location": {
+        "chapter": 1,
+        "paragraph": 41,
+        "quote": "It was the kind of voice that the ear follows up and down, as if each speech is an arrangement of notes that will never be played again"
+      },
+      "lexical_unit": "arrangement of notes",
+      "contextual_meaning": "Daisy's voice has a unique, captivating musical quality",
+      "basic_meaning": "musical composition of sounds",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "MUSIC",
+      "target_domain": "VOICE/SPEECH",
+      "cmt_mapping": "SPEECH IS MUSIC",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch1-010",
+      "location": {
+        "chapter": 1,
+        "paragraph": 56,
+        "quote": "the glow faded, each light deserting her with lingering regret, like children leaving a pleasant street at dusk"
+      },
+      "lexical_unit": "light deserting her",
+      "contextual_meaning": "the fading sunset marked a loss of romantic mood and emotional warmth",
+      "basic_meaning": "light leaving or abandoning a surface",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT/ILLUMINATION",
+      "target_domain": "EMOTIONAL STATE/ROMANCE",
+      "cmt_mapping": "ROMANCE IS LIGHT",
+      "function": ["theme", "narrative"]
+    },
+    {
+      "id": "ch1-011",
+      "location": {
+        "chapter": 1,
+        "paragraph": 58,
+        "quote": "a stirring warmth flowed from her, as if her heart was trying to come out to you concealed in one of those breathless, thrilling words"
+      },
+      "lexical_unit": "warmth flowed",
+      "contextual_meaning": "Daisy projected emotional intimacy and charm",
+      "basic_meaning": "heat moving as a liquid current",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "HEAT/LIQUID FLOW",
+      "target_domain": "EMOTIONAL CONNECTION",
+      "cmt_mapping": "EMOTION IS HEAT FLOW",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch1-012",
+      "location": {
+        "chapter": 1,
+        "paragraph": 82,
+        "quote": "a single green light, minute and far away, that might have been the end of a dock"
+      },
+      "lexical_unit": "green light",
+      "contextual_meaning": "the green light represents Gatsby's hope and desire for Daisy, his dream of the future",
+      "basic_meaning": "a small illumination of green color",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT",
+      "target_domain": "HOPE/DESIRE",
+      "cmt_mapping": "DESIRE IS LIGHT",
+      "function": ["theme", "narrative"]
+    }
+  ]
+}

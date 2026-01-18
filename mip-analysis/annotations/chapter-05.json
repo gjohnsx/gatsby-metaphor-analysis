@@ -1,0 +1,210 @@
+{
+  "chapter": 5,
+  "total_metaphors": 12,
+  "annotations": [
+    {
+      "id": "ch5-001",
+      "location": {
+        "chapter": 5,
+        "paragraph": 1,
+        "quote": "my house was on fire. Two o'clock and the whole corner of the peninsula was blazing with light"
+      },
+      "lexical_unit": "blazing with light",
+      "contextual_meaning": "Gatsby's house is so brilliantly lit it resembles a conflagration, showing his restless anticipation",
+      "basic_meaning": "burning intensely with flames",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "FIRE",
+      "target_domain": "ILLUMINATION/HOPE",
+      "cmt_mapping": "HOPE IS LIGHT/FIRE",
+      "function": ["theme", "characterization"]
+    },
+    {
+      "id": "ch5-002",
+      "location": {
+        "chapter": 5,
+        "paragraph": 1,
+        "quote": "the house had winked into the darkness"
+      },
+      "lexical_unit": "winked",
+      "contextual_meaning": "the flickering lights give the house a conspiratorial, knowing quality",
+      "basic_meaning": "to close and open one eye quickly",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "HUMAN GESTURE",
+      "target_domain": "BUILDING/LIGHT",
+      "cmt_mapping": "BUILDINGS ARE PERSONS",
+      "function": ["setting"]
+    },
+    {
+      "id": "ch5-003",
+      "location": {
+        "chapter": 5,
+        "paragraph": 2,
+        "quote": "Your place looks like the World's Fair"
+      },
+      "lexical_unit": "World's Fair",
+      "contextual_meaning": "Gatsby's house is a spectacle of display, an exhibition of wealth and aspiration",
+      "basic_meaning": "international exposition showcasing achievements",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "EXHIBITION/SPECTACLE",
+      "target_domain": "WEALTH DISPLAY",
+      "cmt_mapping": "WEALTH IS DISPLAY",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch5-004",
+      "location": {
+        "chapter": 5,
+        "paragraph": 19,
+        "quote": "Gatsby, pale as death, with his hands plunged like weights in his coat pockets"
+      },
+      "lexical_unit": "pale as death / hands like weights",
+      "contextual_meaning": "Gatsby's extreme nervousness manifests physically as deathly pallor and heaviness",
+      "basic_meaning": "colorless like a corpse; heavy objects",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "DEATH/PHYSICAL WEIGHT",
+      "target_domain": "EMOTIONAL STATE",
+      "cmt_mapping": "ANXIETY IS PHYSICAL BURDEN",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch5-005",
+      "location": {
+        "chapter": 5,
+        "paragraph": 33,
+        "quote": "He literally glowed; without a word or a gesture of exultation a new well-being radiated from him"
+      },
+      "lexical_unit": "glowed / radiated",
+      "contextual_meaning": "Gatsby's joy at reuniting with Daisy manifests as visible light emanating from him",
+      "basic_meaning": "to emit light and heat",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT EMISSION",
+      "target_domain": "EMOTIONAL STATE",
+      "cmt_mapping": "HAPPINESS IS RADIANCE",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch5-006",
+      "location": {
+        "chapter": 5,
+        "paragraph": 34,
+        "quote": "he smiled like a weather man, like an ecstatic patron of recurrent light"
+      },
+      "lexical_unit": "ecstatic patron of recurrent light",
+      "contextual_meaning": "Gatsby celebrates the return of sunshine as if he personally sponsored it, connecting his joy to light",
+      "basic_meaning": "a supporter of regularly appearing illumination",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIGHT/WEATHER",
+      "target_domain": "EMOTIONAL STATE",
+      "cmt_mapping": "HAPPINESS IS SUNSHINE",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch5-007",
+      "location": {
+        "chapter": 5,
+        "paragraph": 40,
+        "quote": "he was running down like an over-wound clock"
+      },
+      "lexical_unit": "running down like an over-wound clock",
+      "contextual_meaning": "Gatsby's intense emotional pitch is unsustainable, and he begins to lose energy after the climax",
+      "basic_meaning": "a mechanical timepiece losing power after being wound too tightly",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "MECHANICAL DEVICE",
+      "target_domain": "EMOTIONAL STATE",
+      "cmt_mapping": "EMOTION IS MECHANICAL ENERGY",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch5-008",
+      "location": {
+        "chapter": 5,
+        "paragraph": 41,
+        "quote": "his shirts, piled like bricks in stacks a dozen high"
+      },
+      "lexical_unit": "piled like bricks",
+      "contextual_meaning": "the shirts become building materials, constructing Gatsby's performed identity and wealth",
+      "basic_meaning": "stacked like construction materials",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "CONSTRUCTION MATERIAL",
+      "target_domain": "CLOTHING/WEALTH",
+      "cmt_mapping": "WEALTH IS CONSTRUCTION",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch5-009",
+      "location": {
+        "chapter": 5,
+        "paragraph": 45,
+        "quote": "the colossal significance of that light had now vanished forever"
+      },
+      "lexical_unit": "colossal significance",
+      "contextual_meaning": "the green light loses its symbolic power now that Gatsby has Daisy physically present",
+      "basic_meaning": "enormous importance or meaning",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "SIZE",
+      "target_domain": "MEANING/IMPORTANCE",
+      "cmt_mapping": "IMPORTANCE IS SIZE",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch5-010",
+      "location": {
+        "chapter": 5,
+        "paragraph": 45,
+        "quote": "It had seemed as close as a star to the moon"
+      },
+      "lexical_unit": "as close as a star to the moon",
+      "contextual_meaning": "the light seemed near but was actually impossibly distant, like desire for an unattainable ideal",
+      "basic_meaning": "the apparent proximity of celestial bodies that are actually far apart",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "CELESTIAL DISTANCE",
+      "target_domain": "DESIRE/ATTAINABILITY",
+      "cmt_mapping": "DESIRE IS REACHING FOR STARS",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch5-011",
+      "location": {
+        "chapter": 5,
+        "paragraph": 45,
+        "quote": "His count of enchanted objects had diminished by one"
+      },
+      "lexical_unit": "enchanted objects",
+      "contextual_meaning": "Gatsby invested magical significance in symbols of his dream; possessing Daisy removes one",
+      "basic_meaning": "items under a magical spell",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "MAGIC",
+      "target_domain": "SYMBOLIC MEANING",
+      "cmt_mapping": "MEANING IS ENCHANTMENT",
+      "function": ["theme"]
+    },
+    {
+      "id": "ch5-012",
+      "location": {
+        "chapter": 5,
+        "paragraph": 59,
+        "quote": "that voice was a deathless song"
+      },
+      "lexical_unit": "deathless song",
+      "contextual_meaning": "Daisy's voice has an immortal, transcendent quality that captivates Gatsby beyond reason",
+      "basic_meaning": "a song that never dies",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "IMMORTALITY/MUSIC",
+      "target_domain": "VOICE/ATTRACTION",
+      "cmt_mapping": "ATTRACTION IS ETERNAL MUSIC",
+      "function": ["characterization", "theme"]
+    }
+  ]
+}

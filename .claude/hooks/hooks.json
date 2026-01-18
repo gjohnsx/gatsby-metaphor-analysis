@@ -1,0 +1,29 @@
+{
+  "description": "MIP Pipeline hooks for validating subagent outputs",
+  "hooks": {
+    "SubagentStop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "You are validating a subagent that was part of the MIP pipeline for Gatsby metaphor analysis.\n\nCheck if this subagent was annotating a chapter (producing chapter-XX.json). If so, verify:\n1. The JSON file was written to mip-analysis/annotations/\n2. The file contains 8-15 metaphor annotations\n3. Each annotation has required fields: id, location, lexical_unit, contextual_meaning, basic_meaning, mipvu_type, source_domain, target_domain\n\nIf validation passes OR this wasn't a chapter annotation task, return: {\"decision\": \"approve\"}\n\nIf a chapter annotation failed or is incomplete, return:\n{\"decision\": \"block\", \"reason\": \"Chapter annotation incomplete: [specific issue]\"}",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "You are validating the MIP orchestrator completion.\n\nIf this is the mip-orchestrator agent stopping, verify all 7 phases completed:\n1. mip-analysis/research-notes.md exists\n2. mip-analysis/annotations/ has 9 JSON files\n3. mip-analysis/cmt-systems.json exists\n4. mip-analysis/cmt-summary.md exists\n5. mip-analysis/outline.md exists\n6. mip-analysis/essay/analysis.md exists\n7. mip-analysis/essay/appendix.md exists\n8. mip-analysis/essay/analysis.pdf exists\n\nIf this is NOT the orchestrator or all outputs exist, return: {\"decision\": \"approve\"}\n\nIf outputs are missing, return:\n{\"decision\": \"block\", \"reason\": \"Pipeline incomplete: missing [list files]\"}",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

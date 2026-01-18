@@ -2,9 +2,25 @@
 
 Literary analysis of *The Great Gatsby* for a Treasury AI Specialist job application. Demonstrates responsible AI-assisted work with full transparency, using a skills-based pipeline.
 
-## Skills Pipeline
+## Skills Pipelines
 
-This project uses 6 custom skills in sequence:
+### MIP Pipeline (Systematic Metaphor Analysis)
+
+The MIP (Metaphor Identification Procedure) pipeline applies CMT (Conceptual Metaphor Theory) methodology:
+
+1. `/mip-research` → Research Gatsby metaphor scholarship, establish seed CMT systems
+2. `/mip-annotate` → Parallel annotation of 9 chapters (spawns 9 subagents)
+3. `/mip-cluster` → Cluster metaphors into 4 major CMT systems
+4. `/mip-outline` → Structure essay with thesis and word budgets
+5. `/mip-draft` → Write full academic essay (~3250 words)
+6. `/mip-verify` → Verify quotes, validate claims, generate appendix
+7. `/mip-pdf` → Generate final PDF via pandoc
+
+Output: `mip-analysis/` directory with research notes, 9 annotation JSON files, CMT analysis, essay, appendix, and PDF.
+
+### Original Pipeline
+
+6 custom skills for general essay workflow:
 
 1. `/research-gatsby` → Gather scholarly sources and quotes
 2. `/outline-essay` → Structure the argument
@@ -19,6 +35,19 @@ Skills are defined in `.claude/skills/`. See [ORCHESTRATION.md](ORCHESTRATION.md
 
 ```
 ├── .claude/skills/          ← Skill definitions
+│   └── mip-pipeline/        ← MIP analysis skills (7 phases)
+├── book/chapters/           ← Source text (chapter-01.txt through chapter-09.txt)
+├── mip-analysis/            ← MIP pipeline output
+│   ├── research-notes.md
+│   ├── annotations/         ← chapter-01.json through chapter-09.json
+│   ├── cmt-systems.json
+│   ├── cmt-summary.md
+│   ├── outline.md
+│   └── essay/
+│       ├── analysis.md
+│       ├── appendix.md
+│       ├── verification-report.md
+│       └── analysis.pdf
 ├── essay/                   ← English essay and summary
 ├── translations/            ← Spanish and Mandarin versions
 ├── references/              ← Bibliography
@@ -38,6 +67,14 @@ Skills are defined in `.claude/skills/`. See [ORCHESTRATION.md](ORCHESTRATION.md
 
 ## Commands
 
-Run skills in sequence: `/research-gatsby` → `/outline-essay` → `/draft-essay` → `/verify-essay` → `/translate-essay` → `/verify-translation`
+**MIP Pipeline** (systematic metaphor analysis):
+```
+/mip-research → /mip-annotate → /mip-cluster → /mip-outline → /mip-draft → /mip-verify → /mip-pdf
+```
+
+**Original Pipeline** (general essay):
+```
+/research-gatsby → /outline-essay → /draft-essay → /verify-essay → /translate-essay → /verify-translation
+```
 
 Generate PDFs: `pandoc essay/analysis.md -o essay/analysis.pdf`

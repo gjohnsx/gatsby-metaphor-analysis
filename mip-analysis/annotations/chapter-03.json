@@ -1,0 +1,193 @@
+{
+  "chapter": 3,
+  "total_metaphors": 11,
+  "annotations": [
+    {
+      "id": "ch3-001",
+      "location": {
+        "chapter": 3,
+        "paragraph": 1,
+        "quote": "In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars"
+      },
+      "lexical_unit": "like moths",
+      "contextual_meaning": "guests are drawn irresistibly to Gatsby's illuminated parties, circling the light",
+      "basic_meaning": "insects attracted to and circling light sources",
+      "mip_decision": true,
+      "mipvu_type": "direct",
+      "source_domain": "INSECTS/MOTHS",
+      "target_domain": "PARTY GUESTS",
+      "cmt_mapping": "ATTRACTION IS BEING DRAWN TO LIGHT",
+      "function": ["theme", "setting"]
+    },
+    {
+      "id": "ch3-002",
+      "location": {
+        "chapter": 3,
+        "paragraph": 1,
+        "quote": "his two motorboats slit the waters of the Sound"
+      },
+      "lexical_unit": "slit the waters",
+      "contextual_meaning": "the boats cut through the water with aggressive precision, suggesting wealth's power",
+      "basic_meaning": "to make a long narrow cut",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "CUTTING/VIOLENCE",
+      "target_domain": "MOVEMENT THROUGH WATER",
+      "cmt_mapping": "MOVEMENT IS CUTTING",
+      "function": ["setting", "theme"]
+    },
+    {
+      "id": "ch3-003",
+      "location": {
+        "chapter": 3,
+        "paragraph": 3,
+        "quote": "enough coloured lights to make a Christmas tree of Gatsby's enormous garden"
+      },
+      "lexical_unit": "Christmas tree",
+      "contextual_meaning": "the garden becomes a spectacular display of light and festivity",
+      "basic_meaning": "decorated evergreen tree for Christmas celebration",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "HOLIDAY DISPLAY",
+      "target_domain": "PARTY SPECTACLE",
+      "cmt_mapping": "WEALTH IS DISPLAY/SPECTACLE",
+      "function": ["theme", "setting"]
+    },
+    {
+      "id": "ch3-004",
+      "location": {
+        "chapter": 3,
+        "paragraph": 4,
+        "quote": "the orchestra is playing yellow cocktail music"
+      },
+      "lexical_unit": "yellow cocktail music",
+      "contextual_meaning": "the music has a bright, intoxicating, golden quality matching the mood",
+      "basic_meaning": "yellow is a color, not a quality of sound",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "COLOR/LIGHT",
+      "target_domain": "MUSICAL QUALITY",
+      "cmt_mapping": "SOUND IS COLOR",
+      "function": ["setting"]
+    },
+    {
+      "id": "ch3-005",
+      "location": {
+        "chapter": 3,
+        "paragraph": 4,
+        "quote": "Laughter is easier minute by minute, spilled with prodigality, tipped out at a cheerful word"
+      },
+      "lexical_unit": "spilled with prodigality",
+      "contextual_meaning": "laughter flows freely and wastefully, like champagne being poured carelessly",
+      "basic_meaning": "a liquid spilling over a container's edge",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "LIQUID OVERFLOW",
+      "target_domain": "EMOTIONAL EXPRESSION",
+      "cmt_mapping": "EMOTIONS ARE LIQUIDS",
+      "function": ["theme", "setting"]
+    },
+    {
+      "id": "ch3-006",
+      "location": {
+        "chapter": 3,
+        "paragraph": 4,
+        "quote": "the sea-change of faces and voices and colour under the constantly changing light"
+      },
+      "lexical_unit": "sea-change",
+      "contextual_meaning": "the party undergoes constant transformation, like the ocean's shifting surface",
+      "basic_meaning": "a transformation, especially in Shakespeare's sense of complete metamorphosis",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "OCEAN/SEA TRANSFORMATION",
+      "target_domain": "SOCIAL FLUX",
+      "cmt_mapping": "SOCIAL CHANGE IS OCEANIC TRANSFORMATION",
+      "function": ["setting", "theme"]
+    },
+    {
+      "id": "ch3-007",
+      "location": {
+        "chapter": 3,
+        "paragraph": 25,
+        "quote": "This fella's a regular Belasco. It's a triumph. What thoroughness! What realism!"
+      },
+      "lexical_unit": "regular Belasco",
+      "contextual_meaning": "Gatsby is compared to a famous theatrical producer, suggesting his life is an elaborate performance",
+      "basic_meaning": "David Belasco was a Broadway impresario known for realistic stagecraft",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "THEATER/PERFORMANCE",
+      "target_domain": "LIFE/IDENTITY",
+      "cmt_mapping": "LIFE IS THEATER",
+      "function": ["characterization", "theme"]
+    },
+    {
+      "id": "ch3-008",
+      "location": {
+        "chapter": 3,
+        "paragraph": 38,
+        "quote": "It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life"
+      },
+      "lexical_unit": "eternal reassurance",
+      "contextual_meaning": "Gatsby's smile offers a sense of complete understanding and acceptance that transcends the moment",
+      "basic_meaning": "comfort or confidence lasting forever",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "TIMELESSNESS",
+      "target_domain": "EMOTIONAL EFFECT",
+      "cmt_mapping": "POWERFUL EMOTION IS ETERNAL",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch3-009",
+      "location": {
+        "chapter": 3,
+        "paragraph": 38,
+        "quote": "It understood you just so far as you wanted to be understood, believed in you as you would like to believe in yourself"
+      },
+      "lexical_unit": "It understood you",
+      "contextual_meaning": "Gatsby's smile personified as having intelligence and empathy",
+      "basic_meaning": "smiles cannot literally understand",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "HUMAN COGNITION",
+      "target_domain": "FACIAL EXPRESSION",
+      "cmt_mapping": "EXPRESSIONS ARE PERSONS",
+      "function": ["characterization"]
+    },
+    {
+      "id": "ch3-010",
+      "location": {
+        "chapter": 3,
+        "paragraph": 72,
+        "quote": "I hurried down the white chasms of lower New York"
+      },
+      "lexical_unit": "white chasms",
+      "contextual_meaning": "the tall buildings create deep canyon-like streets in the city",
+      "basic_meaning": "deep fissures in rock or earth",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "GEOLOGICAL FORMATION",
+      "target_domain": "URBAN ARCHITECTURE",
+      "cmt_mapping": "CITY IS NATURAL LANDSCAPE",
+      "function": ["setting"]
+    },
+    {
+      "id": "ch3-011",
+      "location": {
+        "chapter": 3,
+        "paragraph": 74,
+        "quote": "At the enchanted metropolitan twilight I felt a haunting loneliness sometimes"
+      },
+      "lexical_unit": "enchanted metropolitan twilight",
+      "contextual_meaning": "the city at dusk has a magical, spellbinding quality that evokes both wonder and melancholy",
+      "basic_meaning": "twilight is a time of day; enchantment involves magic",
+      "mip_decision": true,
+      "mipvu_type": "indirect",
+      "source_domain": "MAGIC/ENCHANTMENT",
+      "target_domain": "URBAN ATMOSPHERE",
+      "cmt_mapping": "URBAN EXPERIENCE IS ENCHANTMENT",
+      "function": ["setting", "theme"]
+    }
+  ]
+}
