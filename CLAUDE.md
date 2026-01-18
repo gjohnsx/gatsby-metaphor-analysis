@@ -47,7 +47,7 @@ Skills are defined in `.claude/skills/`. See [ORCHESTRATION.md](ORCHESTRATION.md
 │       ├── analysis.md
 │       ├── appendix.md
 │       ├── verification-report.md
-│       └── analysis.pdf
+│       └── analysis.html
 ├── essay/                   ← English essay and summary
 ├── translations/            ← Spanish and Mandarin versions
 ├── references/              ← Bibliography
@@ -71,6 +71,7 @@ Skills are defined in `.claude/skills/`. See [ORCHESTRATION.md](ORCHESTRATION.md
 ```
 /mip-research → /mip-annotate → /mip-cluster → /mip-outline → /mip-draft → /mip-verify → /mip-pdf
 ```
+Or use the `mip-orchestrator` agent to run all 7 phases automatically.
 
 **Original Pipeline** (general essay):
 ```
