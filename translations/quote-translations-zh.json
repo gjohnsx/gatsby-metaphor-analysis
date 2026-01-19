@@ -1,0 +1,569 @@
+{
+  "metadata": {
+    "source_registry": "translations/quote-registry.json",
+    "lookup_date": "2026-01-18",
+    "languages": ["mandarin"],
+    "translator": "巫宁坤 (Wu Ningkun)",
+    "publisher": "译林出版社"
+  },
+  "quotes": [
+    {
+      "id": "Q001",
+      "text": "So we beat on, boats against the current, borne back ceaselessly into the past",
+      "chapter": 9,
+      "translations": {
+        "mandarin": {
+          "text": "于是我们奋力向前划，逆流向上的小舟，不停地倒退，进入过去。",
+          "found": true,
+          "notes": "Final line of novel"
+        }
+      }
+    },
+    {
+      "id": "Q002",
+      "text": "stretched out his arms toward the dark water",
+      "chapter": 1,
+      "translations": {
+        "mandarin": {
+          "text": "他朝着幽暗的海水把两只胳膊伸了出去",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q003",
+      "text": "a single green light, minute and far away, that might have been the end of a dock",
+      "chapter": 1,
+      "translations": {
+        "mandarin": {
+          "text": "一盏绿灯，又小又远，也许是一座码头的尽头",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q004",
+      "text": "In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars",
+      "chapter": 3,
+      "translations": {
+        "mandarin": {
+          "text": "在他蔚蓝的花园里，男男女女像飞蛾一般在笑语、香摈和繁星中间来来往往",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q005",
+      "text": "like the World's Fair",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "像世界博览会一样",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q006",
+      "text": "He literally glowed; without a word or a gesture of exultation a new well-being radiated from him",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "他简直是光芒四射。虽然没有任何表示欣喜的言语姿势，一种新的幸福感从他身上散发出来，充塞了那间小屋子",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q007",
+      "text": "smiled like a weather man, like an ecstatic patron of recurrent light",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "像一个气象预报员又像一个欣喜若狂的回归光守护神似的露出了笑容",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q008",
+      "text": "the colossal significance of that light had now vanished forever. Compared to the great distance that had separated him from Daisy it had seemed very near to her, almost touching her. It had seemed as close as a star to the moon",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "那盏灯的巨大意义现在永远消失了。和那把他跟黛西分开的遥远距离相比较，那盏灯曾经似乎离她很近，几乎碰得着她。那就好像一颗星离月亮那么近一样",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q009",
+      "text": "count of enchanted objects had diminished by one",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "他的神奇的宝物已经减少了一件",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q010",
+      "text": "Myrtle Wilson, her life violently extinguished, knelt in the road and mingled her thick dark blood with the dust",
+      "chapter": 7,
+      "translations": {
+        "mandarin": {
+          "text": "茉特尔·威尔逊在那里跪在公路当中，死于非命，她那发黑的浓血和尘土混合在一起",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q011",
+      "text": "This is a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens; where ashes take the forms of houses and chimneys and rising smoke and, finally, with a transcendent effort, of ash-grey men",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "这是一个灰烬的山谷--一个离奇古怪的农场，在这里灰烬像麦子一样生长，长成小山小丘和奇形怪状的园子。在这里灰烬堆成房屋、烟囱和炊烟的形式，最后，经过超绝的努力，堆成一个个灰蒙蒙的人",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q012",
+      "text": "foul dust",
+      "chapter": 1,
+      "translations": {
+        "mandarin": {
+          "text": "恶浊的灰尘",
+          "found": true,
+          "notes": "From '是在他的幻梦消逝后跟踪而来的恶浊的灰尘'"
+        }
+      }
+    },
+    {
+      "id": "Q013",
+      "text": "floated in the wake of his dreams",
+      "chapter": 1,
+      "translations": {
+        "mandarin": {
+          "text": "在他的幻梦消逝后跟踪而来",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q014",
+      "text": "ash-grey men who move dimly and already crumbling through the powdery air",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "灰蒙蒙的人，隐隐约约地在走动，而且已经在尘土飞扬的空气中化为灰烬了",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q015",
+      "text": "a blond, spiritless man, anaemic, and faintly handsome",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "头发金黄、没精打采的人，脸上没有血色，样子还不难看",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q016",
+      "text": "veiled",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "笼罩",
+          "found": true,
+          "notes": "From '一层灰白色的尘土笼罩着他深色的衣服'"
+        }
+      }
+    },
+    {
+      "id": "Q017",
+      "text": "a white ashen dust",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "灰白色的尘土",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q018",
+      "text": "the nerves of her body were continually smouldering",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "她浑身的神经都在不停地燃烧",
+          "found": true,
+          "notes": "Translated as burning/smouldering"
+        }
+      }
+    },
+    {
+      "id": "Q019",
+      "text": "careless people",
+      "chapter": 9,
+      "translations": {
+        "mandarin": {
+          "text": "粗心大意的人",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q020",
+      "text": "smashed up things and creatures and then retreated back into their money or their vast carelessness, or whatever it was that kept them together, and let other people clean up the mess they had made",
+      "chapter": 9,
+      "translations": {
+        "mandarin": {
+          "text": "他们砸碎了东西，毁灭了人，然后就退缩到自己的金钱或者麻木不仁或者不管什么使他们留在一起的东西之中，让别人去收拾他们的烂摊子",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q021",
+      "text": "the eyes of Doctor T. J. Eckleburg",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "t·j·埃克尔堡大夫的眼睛",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q022",
+      "text": "retinas are one yard high",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "瞳仁就有一码高",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q023",
+      "text": "brood on over the solemn dumping ground",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "阴郁地俯视着这片阴沉沉的灰堆",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q024",
+      "text": "God sees everything",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "上帝看见一切",
+          "found": true,
+          "notes": "Wilson's statement in Chapter 8"
+        }
+      }
+    },
+    {
+      "id": "Q025",
+      "text": "many paintless days, under sun and rain",
+      "chapter": 2,
+      "translations": {
+        "mandarin": {
+          "text": "年深月久，日晒雨淋，油漆剥落",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q026",
+      "text": "Can't repeat the past?' he cried incredulously. 'Why of course you can!",
+      "chapter": 6,
+      "translations": {
+        "mandarin": {
+          "text": "不能重温旧梦？他大不以为然地喊道，哪儿的话，我当然能够！",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q027",
+      "text": "He looked around him wildly, as if the past were lurking here in the shadow of his house, just out of reach of his hand",
+      "chapter": 6,
+      "translations": {
+        "mandarin": {
+          "text": "他发狂地东张西望，仿佛他的旧梦就隐藏在这里，他的房子的阴影里，几乎一伸手就可以抓到的",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q028",
+      "text": "a miserable but irresistible journey to Louisville on the last of his army pay",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "痛苦不堪而又不由自主地用他军饷所余的最后的钱到路易斯维尔去了一趟",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q029",
+      "text": "where their footsteps had clicked together through the November night",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "当年他俩在十一月的夜晚并肩散步的街道",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q030",
+      "text": "the out-of-the-way places to which they had driven in her white car",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "当年开着她那辆白色汽车去过的那些偏僻地方",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q031",
+      "text": "So we beat on, boats against the current, borne back ceaselessly into the past",
+      "chapter": 9,
+      "translations": {
+        "mandarin": {
+          "text": "于是我们奋力向前划，逆流向上的小舟，不停地倒退，进入过去。",
+          "found": true,
+          "notes": "Duplicate of Q001 - final line of novel"
+        }
+      }
+    },
+    {
+      "id": "Q032",
+      "text": "This fella's a regular Belasco. It's a triumph. What thoroughness! What realism!",
+      "chapter": 3,
+      "translations": {
+        "mandarin": {
+          "text": "这家伙简直是个贝拉斯科。真是巧夺天工。多么一丝不苟！多么逼真！",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q033",
+      "text": "sprang from his Platonic conception of himself. He was a son of God—a phrase which, if it means anything, means just that—and he must be about His Father's business, the service of a vast, vulgar, and meretricious beauty",
+      "chapter": 6,
+      "translations": {
+        "mandarin": {
+          "text": "来自他对自己的柏拉图式的理念。他是上帝的儿子--这个称号，如果有什么意义的话，就是字面的意思--因此他必须为他的天父效命，献身于一种博大、庸俗、华而不实的美",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q034",
+      "text": "a turbaned 'character' leaking sawdust at every pore",
+      "chapter": 4,
+      "translations": {
+        "mandarin": {
+          "text": "一个裹着头巾的傀儡戏里的\"角色\"，一面从身子里每个孔洞里往外漏木屑",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q035",
+      "text": "piled like bricks in stacks a dozen high",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "像砖头一样堆起来",
+          "found": true,
+          "notes": "Describing shirts"
+        }
+      }
+    },
+    {
+      "id": "Q036",
+      "text": "the World's Fair",
+      "chapter": 5,
+      "translations": {
+        "mandarin": {
+          "text": "世界博览会",
+          "found": true,
+          "notes": "Same as Q005"
+        }
+      }
+    },
+    {
+      "id": "Q037",
+      "text": "his career as Trimalchio was over",
+      "chapter": 7,
+      "translations": {
+        "mandarin": {
+          "text": "他作为特里马尔乔的生涯……现在又莫名其妙地结束了",
+          "found": true,
+          "notes": "Trimalchio translated as 特里马尔乔"
+        }
+      }
+    },
+    {
+      "id": "Q038",
+      "text": "the whole caravansary had fallen in like a card house at the disapproval in her eyes",
+      "chapter": 7,
+      "translations": {
+        "mandarin": {
+          "text": "这座大酒店就像纸牌搭的房子一样整个坍掉了",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q039",
+      "text": "dispensed starlight to casual moths",
+      "chapter": 4,
+      "translations": {
+        "mandarin": {
+          "text": "把星光施与来来往往的飞蛾",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q040",
+      "text": "musty",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "霉烘烘",
+          "found": true,
+          "notes": "Describing Gatsby's house"
+        }
+      }
+    },
+    {
+      "id": "Q041",
+      "text": "an inexplicable amount of dust everywhere",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "多得莫名其妙的灰尘",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q042",
+      "text": "like pavilions",
+      "chapter": 8,
+      "translations": {
+        "mandarin": {
+          "text": "帐篷布似的",
+          "found": true,
+          "notes": "Describing heavy curtains"
+        }
+      }
+    },
+    {
+      "id": "Q043",
+      "text": "Her voice is full of money",
+      "chapter": 7,
+      "translations": {
+        "mandarin": {
+          "text": "她的声音充满了金钱",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q044",
+      "text": "that was the inexhaustible charm that rose and fell in it, the jingle of it, the cymbals' song of it. ... High in a white palace the king's daughter, the golden girl",
+      "chapter": 7,
+      "translations": {
+        "mandarin": {
+          "text": "这正是她声音里抑扬起伏的无穷无尽的魅力的源泉，金钱丁当的声音，铙钹齐鸣的歌声……高高的在一座白色的宫殿里，国王的女儿，黄金女郎",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q045",
+      "text": "the old island here that flowered once for Dutch sailors' eyes—a fresh, green breast of the new world",
+      "chapter": 9,
+      "translations": {
+        "mandarin": {
+          "text": "当年为荷兰水手的眼睛放出异彩的这个古岛--新世界的一片清新碧绿的地方",
+          "found": true,
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "Q046",
+      "text": "pandered in whispers to the last and greatest of all human dreams",
+      "chapter": 9,
+      "translations": {
+        "mandarin": {
+          "text": "低声响应人类最后的也是最伟大的梦想",
+          "found": true,
+          "notes": ""
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_quotes": 46,
+    "found": 46,
+    "not_found": 0,
+    "notes": "All quotes successfully located in the official Chinese translation by 巫宁坤 (Wu Ningkun), published by 译林出版社. Q001 and Q031 are duplicates of the same quote (final line of the novel)."
+  }
+}

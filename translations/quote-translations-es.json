@@ -1,0 +1,470 @@
+{
+  "metadata": {
+    "source_registry": "translations/quote-registry.json",
+    "lookup_date": "2026-01-18",
+    "target_language": "spanish",
+    "translation_source": "Official Spanish translation (book/chapters-es/)"
+  },
+  "quotes": [
+    {
+      "id": "Q001",
+      "english": "So we beat on, boats against the current, borne back ceaselessly into the past",
+      "chapter": 9,
+      "spanish": {
+        "text": "Así que seguimos, barcos contra la corriente, arrastrados incesantemente hacia el pasado",
+        "found": true,
+        "notes": "Final line of the novel, Chapter 9"
+      }
+    },
+    {
+      "id": "Q002",
+      "english": "stretched out his arms toward the dark water",
+      "chapter": 1,
+      "spanish": {
+        "text": "extendió los brazos hacia el agua oscura",
+        "found": true,
+        "notes": "Found in context: Gatsby reaching toward the green light"
+      }
+    },
+    {
+      "id": "Q003",
+      "english": "a single green light, minute and far away, that might have been the end of a dock",
+      "chapter": 1,
+      "spanish": {
+        "text": "una única luz verde, diminuta y lejana, que podría haber sido el extremo de un muelle",
+        "found": true,
+        "notes": "Chapter 1 closing scene"
+      }
+    },
+    {
+      "id": "Q004",
+      "english": "In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars",
+      "chapter": 3,
+      "spanish": {
+        "text": "En sus jardines azules, hombres y chicas iban y venían como polillas entre los susurros, el champán y las estrellas",
+        "found": true,
+        "notes": "Opening of Chapter 3"
+      }
+    },
+    {
+      "id": "Q005",
+      "english": "like the World's Fair",
+      "chapter": 5,
+      "spanish": {
+        "text": "la Feria Mundial",
+        "found": true,
+        "notes": "Nick describing Gatsby's illuminated house"
+      }
+    },
+    {
+      "id": "Q006",
+      "english": "He literally glowed; without a word or a gesture of exultation a new well-being radiated from him",
+      "chapter": 5,
+      "spanish": {
+        "text": "Literalmente brillaba; sin una palabra o un gesto de exultación, un nuevo bienestar irradiaba de él",
+        "found": true,
+        "notes": "After Gatsby's reunion with Daisy"
+      }
+    },
+    {
+      "id": "Q007",
+      "english": "smiled like a weather man, like an ecstatic patron of recurrent light",
+      "chapter": 5,
+      "spanish": {
+        "text": "sonrió como un hombre del tiempo, como un patrón extático de la luz recurrente",
+        "found": true,
+        "notes": "Gatsby's reaction when the rain stops"
+      }
+    },
+    {
+      "id": "Q008",
+      "english": "the colossal significance of that light had now vanished forever. Compared to the great distance that had separated him from Daisy it had seemed very near to her, almost touching her. It had seemed as close as a star to the moon",
+      "chapter": 5,
+      "spanish": {
+        "text": "la colosal importancia de esa luz se había desvanecido ahora para siempre. En comparación con la gran distancia que le había separado de Daisy, le había parecido muy cercana, casi tocándola. Había parecido tan cercana como una estrella a la luna",
+        "found": true,
+        "notes": "Nick's reflection on the green light"
+      }
+    },
+    {
+      "id": "Q009",
+      "english": "count of enchanted objects had diminished by one",
+      "chapter": 5,
+      "spanish": {
+        "text": "Su número de objetos encantados había disminuido en uno",
+        "found": true,
+        "notes": "Following the green light passage"
+      }
+    },
+    {
+      "id": "Q010",
+      "english": "Myrtle Wilson, her life violently extinguished, knelt in the road and mingled her thick dark blood with the dust",
+      "chapter": 7,
+      "spanish": {
+        "text": "Myrtle Wilson, con su vida violentamente extinguida, permanecía arrodillada en la carretera y mezclaba su espesa sangre oscura con el polvo",
+        "found": true,
+        "notes": "Description of Myrtle's death"
+      }
+    },
+    {
+      "id": "Q011",
+      "english": "This is a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens; where ashes take the forms of houses and chimneys and rising smoke and, finally, with a transcendent effort, of ash-grey men",
+      "chapter": 2,
+      "spanish": {
+        "text": "Se trata de un valle de cenizas, una finca fantástica en la que las cenizas crecen como el trigo en crestas y colinas y grotescos jardines; en la que las cenizas adoptan las formas de casas y chimeneas y humo ascendente y, finalmente, con un esfuerzo trascendente, de hombres grises como la ceniza",
+        "found": true,
+        "notes": "Opening of Chapter 2"
+      }
+    },
+    {
+      "id": "Q012",
+      "english": "foul dust",
+      "chapter": 1,
+      "spanish": {
+        "text": "polvo asqueroso",
+        "found": true,
+        "notes": "From Nick's opening reflection on Gatsby"
+      }
+    },
+    {
+      "id": "Q013",
+      "english": "floated in the wake of his dreams",
+      "chapter": 1,
+      "spanish": {
+        "text": "flotaba en la estela de sus sueños",
+        "found": true,
+        "notes": "Following 'foul dust'"
+      }
+    },
+    {
+      "id": "Q014",
+      "english": "ash-grey men who move dimly and already crumbling through the powdery air",
+      "chapter": 2,
+      "spanish": {
+        "text": "hombres grises como la ceniza, que se mueven tenuemente y ya desmoronados por el aire polvoriento",
+        "found": true,
+        "notes": "Valley of ashes description"
+      }
+    },
+    {
+      "id": "Q015",
+      "english": "a blond, spiritless man, anaemic, and faintly handsome",
+      "chapter": 2,
+      "spanish": {
+        "text": "un hombre rubio, sin espíritu, anémico y débilmente guapo",
+        "found": true,
+        "notes": "Description of George Wilson"
+      }
+    },
+    {
+      "id": "Q016",
+      "english": "veiled",
+      "chapter": 2,
+      "spanish": {
+        "text": "velaba",
+        "found": true,
+        "notes": "Part of Wilson's suit description"
+      }
+    },
+    {
+      "id": "Q017",
+      "english": "a white ashen dust",
+      "chapter": 2,
+      "spanish": {
+        "text": "Un polvo blanco ceniciento",
+        "found": true,
+        "notes": "Describes dust covering Wilson"
+      }
+    },
+    {
+      "id": "Q018",
+      "english": "the nerves of her body were continually smouldering",
+      "chapter": 2,
+      "spanish": {
+        "text": "los nervios de su cuerpo estuvieran continuamente ardiendo",
+        "found": true,
+        "notes": "Description of Myrtle's vitality"
+      }
+    },
+    {
+      "id": "Q019",
+      "english": "careless people",
+      "chapter": 9,
+      "spanish": {
+        "text": "personas descuidadas",
+        "found": true,
+        "notes": "Nick's judgment of Tom and Daisy"
+      }
+    },
+    {
+      "id": "Q020",
+      "english": "smashed up things and creatures and then retreated back into their money or their vast carelessness, or whatever it was that kept them together, and let other people clean up the mess they had made",
+      "chapter": 9,
+      "spanish": {
+        "text": "destrozaban cosas y criaturas y luego se refugiaban en su dinero o en su enorme despreocupación, o en lo que fuera que los mantenía unidos, y dejaban que otras personas limpiaran el desastre que habían hecho",
+        "found": true,
+        "notes": "Nick's final judgment on Tom and Daisy"
+      }
+    },
+    {
+      "id": "Q021",
+      "english": "the eyes of Doctor T. J. Eckleburg",
+      "chapter": 2,
+      "spanish": {
+        "text": "los ojos del doctor T. J. Eckleburg",
+        "found": true,
+        "notes": "The billboard description"
+      }
+    },
+    {
+      "id": "Q022",
+      "english": "retinas are one yard high",
+      "chapter": 2,
+      "spanish": {
+        "text": "sus retinas miden un metro de altura",
+        "found": true,
+        "notes": "Description of the Eckleburg billboard"
+      }
+    },
+    {
+      "id": "Q023",
+      "english": "brood on over the solemn dumping ground",
+      "chapter": 2,
+      "spanish": {
+        "text": "siguen contemplando el solemne vertedero",
+        "found": true,
+        "notes": "The eyes watching over the valley"
+      }
+    },
+    {
+      "id": "Q024",
+      "english": "God sees everything",
+      "chapter": 8,
+      "spanish": {
+        "text": "Dios lo ve todo",
+        "found": true,
+        "notes": "Wilson's statement, Chapter 8"
+      }
+    },
+    {
+      "id": "Q025",
+      "english": "many paintless days, under sun and rain",
+      "chapter": 2,
+      "spanish": {
+        "text": "muchos días de ausencia de pintura, bajo el sol y la lluvia",
+        "found": true,
+        "notes": "Description of the faded billboard"
+      }
+    },
+    {
+      "id": "Q026",
+      "english": "Can't repeat the past?' he cried incredulously. 'Why of course you can!",
+      "chapter": 6,
+      "spanish": {
+        "text": "\"¿No se puede repetir el pasado?\", gritó incrédulo. \"¡Pues claro que se puede!\"",
+        "found": true,
+        "notes": "Gatsby's famous declaration"
+      }
+    },
+    {
+      "id": "Q027",
+      "english": "He looked around him wildly, as if the past were lurking here in the shadow of his house, just out of reach of his hand",
+      "chapter": 6,
+      "spanish": {
+        "text": "Miró a su alrededor salvajemente, como si el pasado estuviera acechando aquí en la sombra de su casa, justo fuera del alcance de su mano",
+        "found": true,
+        "notes": "Gatsby's spatial relationship to the past"
+      }
+    },
+    {
+      "id": "Q028",
+      "english": "a miserable but irresistible journey to Louisville on the last of his army pay",
+      "chapter": 8,
+      "spanish": {
+        "text": "un miserable pero irresistible viaje a Louisville con lo último de su paga del ejército",
+        "found": true,
+        "notes": "Gatsby's journey after Daisy's wedding"
+      }
+    },
+    {
+      "id": "Q029",
+      "english": "where their footsteps had clicked together through the November night",
+      "chapter": 8,
+      "spanish": {
+        "text": "donde sus pasos habían chasqueado juntos a través de la noche de noviembre",
+        "found": true,
+        "notes": "Gatsby walking Louisville streets"
+      }
+    },
+    {
+      "id": "Q030",
+      "english": "the out-of-the-way places to which they had driven in her white car",
+      "chapter": 8,
+      "spanish": {
+        "text": "los lugares apartados a los que habían ido en el coche blanco de ella",
+        "found": true,
+        "notes": "Gatsby revisiting memory places"
+      }
+    },
+    {
+      "id": "Q031",
+      "english": "So we beat on, boats against the current, borne back ceaselessly into the past",
+      "chapter": 9,
+      "spanish": {
+        "text": "Así que seguimos, barcos contra la corriente, arrastrados incesantemente hacia el pasado",
+        "found": true,
+        "notes": "Duplicate of Q001 - final line"
+      }
+    },
+    {
+      "id": "Q032",
+      "english": "This fella's a regular Belasco. It's a triumph. What thoroughness! What realism!",
+      "chapter": 3,
+      "spanish": {
+        "text": "Este tipo es un auténtico Belasco. Es un triunfo. ¡Qué minuciosidad! ¡Qué realismo!",
+        "found": true,
+        "notes": "Owl Eyes in the library"
+      }
+    },
+    {
+      "id": "Q033",
+      "english": "sprang from his Platonic conception of himself. He was a son of God—a phrase which, if it means anything, means just that—and he must be about His Father's business, the service of a vast, vulgar, and meretricious beauty",
+      "chapter": 6,
+      "spanish": {
+        "text": "surgió de su concepción platónica de sí mismo. Era un hijo de Dios -una frase que, si significa algo, significa precisamente eso- y debía dedicarse a los asuntos de su Padre, al servicio de una belleza vasta, vulgar y meretriz",
+        "found": true,
+        "notes": "Nick's description of Gatsby's self-creation"
+      }
+    },
+    {
+      "id": "Q034",
+      "english": "a turbaned 'character' leaking sawdust at every pore",
+      "chapter": 4,
+      "spanish": {
+        "text": "un \"personaje\" con turbante que goteaba serrín por todos los poros",
+        "found": true,
+        "notes": "Nick's perception of Gatsby's narrative"
+      }
+    },
+    {
+      "id": "Q035",
+      "english": "piled like bricks in stacks a dozen high",
+      "chapter": 5,
+      "spanish": {
+        "text": "apiladas como ladrillos en pilas de una docena de alturas",
+        "found": true,
+        "notes": "Description of Gatsby's shirts"
+      }
+    },
+    {
+      "id": "Q036",
+      "english": "the World's Fair",
+      "chapter": 5,
+      "spanish": {
+        "text": "la Feria Mundial",
+        "found": true,
+        "notes": "Duplicate of Q005"
+      }
+    },
+    {
+      "id": "Q037",
+      "english": "his career as Trimalchio was over",
+      "chapter": 7,
+      "spanish": {
+        "text": "su carrera como Trimalción había terminado",
+        "found": true,
+        "notes": "Opening of Chapter 7"
+      }
+    },
+    {
+      "id": "Q038",
+      "english": "the whole caravansary had fallen in like a card house at the disapproval in her eyes",
+      "chapter": 7,
+      "spanish": {
+        "text": "todo el caravansario se había derrumbado como un castillo de naipes ante la desaprobación de sus ojos",
+        "found": true,
+        "notes": "Daisy's judgment of Gatsby's world"
+      }
+    },
+    {
+      "id": "Q039",
+      "english": "dispensed starlight to casual moths",
+      "chapter": 4,
+      "spanish": {
+        "text": "dispensaba la luz de las estrellas a las polillas casuales",
+        "found": true,
+        "notes": "Jordan's description of Gatsby's parties"
+      }
+    },
+    {
+      "id": "Q040",
+      "english": "musty",
+      "chapter": 8,
+      "spanish": {
+        "text": "mohosas",
+        "found": true,
+        "notes": "Description of Gatsby's house"
+      }
+    },
+    {
+      "id": "Q041",
+      "english": "an inexplicable amount of dust everywhere",
+      "chapter": 8,
+      "spanish": {
+        "text": "una cantidad inexplicable de polvo por todas partes",
+        "found": true,
+        "notes": "Inside Gatsby's house after the tragedy"
+      }
+    },
+    {
+      "id": "Q042",
+      "english": "like pavilions",
+      "chapter": 8,
+      "spanish": {
+        "text": "parecían pabellones",
+        "found": true,
+        "notes": "Description of curtains"
+      }
+    },
+    {
+      "id": "Q043",
+      "english": "Her voice is full of money",
+      "chapter": 7,
+      "spanish": {
+        "text": "Su voz está llena de dinero",
+        "found": true,
+        "notes": "Gatsby's famous observation about Daisy"
+      }
+    },
+    {
+      "id": "Q044",
+      "english": "that was the inexhaustible charm that rose and fell in it, the jingle of it, the cymbals' song of it. ... High in a white palace the king's daughter, the golden girl",
+      "chapter": 7,
+      "spanish": {
+        "text": "ése era el inagotable encanto que subía y bajaba en ella, su tintineo, su canto de platillos. . . . En lo alto de un palacio blanco la hija del rey, la chica de oro",
+        "found": true,
+        "notes": "Nick's elaboration on Daisy's voice"
+      }
+    },
+    {
+      "id": "Q045",
+      "english": "the old island here that flowered once for Dutch sailors' eyes—a fresh, green breast of the new world",
+      "chapter": 9,
+      "spanish": {
+        "text": "la vieja isla que floreció una vez para los ojos de los marineros holandeses: un pecho fresco y verde del nuevo mundo",
+        "found": true,
+        "notes": "Nick's meditation on America"
+      }
+    },
+    {
+      "id": "Q046",
+      "english": "pandered in whispers to the last and greatest of all human dreams",
+      "chapter": 9,
+      "spanish": {
+        "text": "habían susurrado una vez el último y más grande de todos los sueños humanos",
+        "found": true,
+        "notes": "The trees that gave way to Gatsby's house"
+      }
+    }
+  ]
+}
