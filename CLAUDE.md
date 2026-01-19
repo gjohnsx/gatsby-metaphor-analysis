@@ -14,7 +14,7 @@ mip-analysis/            ← Pipeline output
 │   ├── appendix.md      ← 20-sample MIP annotations
 │   └── verification-report.md
 translations/            ← Spanish and Mandarin (in progress)
-.claude/skills/mip-pipeline/  ← 7 MIP skill definitions
+.claude/skills/              ← 7 MIP skills + translation skills
 ```
 
 ## MIP Pipeline
